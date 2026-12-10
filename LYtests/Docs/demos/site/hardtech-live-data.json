@@ -1,6 +1,6 @@
 {
   "2026-12-10": {
-    "updatedAt": "2026-12-10 21:21 (Asia/Shanghai)",
+    "updatedAt": "2026-12-10 22:20 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "机器人落地突破",
@@ -172,7 +172,7 @@
     }
   },
   "2026-12-09": {
-    "updatedAt": "2026-12-10 21:21 (Asia/Shanghai)",
+    "updatedAt": "2026-12-10 22:20 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
@@ -344,12 +344,8 @@
     }
   },
   "2026-12-08": {
-    "updatedAt": "2026-12-10 21:21 (Asia/Shanghai)",
+    "updatedAt": "2026-12-10 22:19 (Asia/Shanghai)",
     "breakthroughs": [
-      {
-        "title": "机器人落地突破",
-        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
-      },
       {
         "title": "模型与应用突破",
         "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
@@ -357,22 +353,26 @@
       {
         "title": "芯片与算力突破",
         "text": "先进制程、算力供给和关键器件价格预期继续牵引产业链。"
+      },
+      {
+        "title": "机器人落地突破",
+        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
       }
     ],
     "sectors": [
       {
         "name": "AI",
-        "ratio": 60,
+        "ratio": 50,
         "color": "#39c2ff"
       },
       {
         "name": "Chip",
-        "ratio": 40,
+        "ratio": 30,
         "color": "#8b93ff"
       },
       {
         "name": "Robotics",
-        "ratio": 0,
+        "ratio": 20,
         "color": "#42d392"
       },
       {
@@ -424,20 +424,20 @@
     },
     "news": [
       {
-        "tag": "芯片",
-        "title": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢",
-        "summary": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网。2026年11月16日，美国商务部工业与安全局（BIS）宣布《管控对先进半导体的远程访问》临时最终规则，11月19日刊载并即时生效，将管制从芯片流向扩展至算力使用与受益方，并对中国等D:5国家实体设置1200万TPP许可线。规则落地不足一月，SK海力士旗下Solidigm放弃纽约州马西两座NAND闪存厂计划，显示管制外溢效应并影响中美AI与半导体供应链本土化。",
-        "quote": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网。2026年11月16日，美国商务部工业与安全局（BIS）宣布《管控对先进半导体的远程访问》临时最终规则，11月19日刊载并即时生效，将管制从芯片流向扩展至算力使用与受益方，并对中国等D:5国家实体设置1200万TPP许可线。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4911669.html"
-      },
-      {
         "tag": "AI",
         "title": "豆包小豆公测、ChatGPT Dots开放后，虎嗅AI100闭门会将讨论个人智能体长期服务瓶颈",
         "summary": "豆包小豆公测、ChatGPT Dots开放后，虎嗅AI100闭门会将讨论个人智能体长期服务瓶颈 虎嗅网。",
         "quote": "豆包小豆公测、ChatGPT Dots开放后，虎嗅AI100闭门会将讨论个人智能体长期服务瓶颈 虎嗅网。",
         "source": "虎嗅网",
         "link": "https://www.huxiu.com/article/4911809.html"
+      },
+      {
+        "tag": "芯片",
+        "title": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢",
+        "summary": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网。",
+        "quote": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://www.huxiu.com/article/4911669.html"
       },
       {
         "tag": "AI",
@@ -456,18 +456,18 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3OFpYS3RUcE1IQkFRM29KV3BpMFp0eGpUaWxJaUxvSmczeDR0aVlrVEZtc0pnNExRWXhVVE1oYnB3Nm1DajVJckFHSWdJMVZhb2dNUFRVZUJxZ1JaS3FGQUx3?oc=5"
       },
       {
-        "tag": "芯片",
-        "title": "台积电暂停为中国大陆客户制造16nm芯片，除非设计企业获得美国出口许可，否则只能用28nm工艺制造芯片",
-        "summary": "台积电暂停为中国大陆客户制造16nm芯片，除非设计企业获得美国出口许可，否则只能用28nm工艺制造芯片 网易新闻客户端",
-        "quote": "",
-        "source": "网易新闻客户端",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSlg5U0VUR0dQT0lQdEg0REVwMVhCWkZvb0hRU2dhaEcyVFI3SlZxVmRVeVN6Zzc5NW5HeFE1SXFrYTZGYzliZWhtbjFlN2NpSlB1MWFJd0FtdE5NMWszMGFoTGw3YWsteFVWNmpUSF9PT24yTDlzQV9mN3ZHbXd4Z1hR?oc=5"
+        "tag": "机器人",
+        "title": "蓝思科技让机器人上手机产线，3C制造是具身智能的第一个“杀手场景”吗？",
+        "summary": "蓝思科技让机器人上手机产线，3C制造是具身智能的第一个“杀手场景”吗？虎嗅网。",
+        "quote": "蓝思科技让机器人上手机产线，3C制造是具身智能的第一个“杀手场景”吗？虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EeHN3TXE4eENjQWtFRXcxN1RPMkk0UmFNRjluV1p6NDV2Vmt0TWxhYjZhb3dZdzZyWlpGRGVNdGhOWXFEdVlIaDBVZS1kS0hxSWtzTw?oc=5"
       },
       {
         "tag": "芯片",
         "title": "黄仁勋复任风波持续，英伟达芯片出口争议与远程算力管制引发供应链调整",
-        "summary": "黄仁勋复任风波持续，英伟达芯片出口争议与远程算力管制引发供应链调整 虎嗅网。",
-        "quote": "黄仁勋复任风波持续，英伟达芯片出口争议与远程算力管制引发供应链调整 虎嗅网。",
+        "summary": "黄仁勋复任风波持续，英伟达芯片出口争议与远程算力管制引发供应链调整 虎嗅网",
+        "quote": "",
         "source": "虎嗅网",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBseXh0NkcyVUlMRFRPVVhHZ0lUYllfXzdRYURvZmNXVTdad3Y3aW5TYV9RMXlrNTJnMUx6bWxDWXBGX0xSMlM4VUNUQ3pESkE1dTFrcA?oc=5"
       },
@@ -488,20 +488,20 @@
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nbUlUczZybEhBUVg5TWRKUXBlVEFFdjljVGRjQmRsdzBsNDNsN3pBX3JINWRHb1hnRENxdmI4U3dRS2pjRjZaUFFIYURibFBRUVEzaQ?oc=5"
       },
       {
+        "tag": "机器人",
+        "title": "鹿明机器人完成数亿元A+轮融资，资金投向技能系统、本体量产与产业场景拓展",
+        "summary": "鹿明机器人完成数亿元A+轮融资，资金投向技能系统、本体量产与产业场景拓展 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNVTBjVXpyZ2Q0Sy1ab240bmVyMVU3UjZnWDZzcENVR0tJSVRoODYyQ3FLMnotbVh3U3BsR193RE1kUjNJZlI5MmhuT2pyQ0VZaTBfRA?oc=5"
+      },
+      {
         "tag": "AI",
         "title": "物理AI赛道上半年融资近千亿 智驾企业跨界转型面临数据与算法四道难关",
         "summary": "物理AI赛道上半年融资近千亿 智驾企业跨界转型面临数据与算法四道难关 虎嗅网",
         "quote": "",
         "source": "虎嗅网",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XRkh3V0pvXy1BVXhkNmtKaUFyY0J2Zi15RGxKOTNZenZHcXhOUXRrV2s5MlNzSkNBeTBHNmpxakhlTjhHbUFqM0FDQjMzZTJXeS1ESw?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "OpenAI与Anthropic联合确认现行密码学弱点，推动全球后量子密码迁移提前至2027年",
-        "summary": "OpenAI与Anthropic联合确认现行密码学弱点，推动全球后量子密码迁移提前至2027年 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nRTlmckl6TklZdVpQclRiS2p3dklVanRvSmRBcUYtTlAtV3pUNnU3bFNCelFKSEc0ang0cTRqRlJPeW5lT2pfa0tqZUJEUUh2cEhpNQ?oc=5"
       }
     ],
     "copy": {
@@ -509,14 +509,14 @@
       "open": "今天的主线很明确：AI 不只是在卷模型能力，已经开始卷交互方式、组织执行和商业落地速度。",
       "insights": [
         "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
-        "🧠 芯片：台积电报价和先进制程景气度，继续决定算力链条的利润分配。",
-        "🦾 机器人：标准体系和关键部件通用化，是商业化速度的前置条件。",
+        "🧠 芯片：先进制程、关键器件和算力供给仍是最确定的主线。",
+        "🦾 机器人：国家级标准体系落地后，行业会加速从展示型产品转向工程交付。",
         "🚗 新能源车：补能效率、整车电气架构和智驾体验正在合并成同一场竞争。"
       ]
     }
   },
   "2026-12-07": {
-    "updatedAt": "2026-12-10 21:20 (Asia/Shanghai)",
+    "updatedAt": "2026-12-10 22:19 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
@@ -598,8 +598,8 @@
       {
         "tag": "机器人",
         "title": "三家大模型公司同周招聘具身智能岗位，宇树科技营收增70%净利降17%引发机器人价值链重估",
-        "summary": "三家大模型公司同周招聘具身智能岗位，宇树科技营收增70%净利降17%引发机器人价值链重估 虎嗅网。12月初，DeepSeek、MiniMax和月之暗面在同周招聘具身智能相关岗位，规模较小，主要用于验证模型能否指挥机器人。同时，宇树科技2026年三季度营收同比增长70%、净利润同比下降17%，显示机器人价值链中大脑与身体的盈利压力正在上升。",
-        "quote": "三家大模型公司同周招聘具身智能岗位，宇树科技营收增70%净利降17%引发机器人价值链重估 虎嗅网。12月初，DeepSeek、MiniMax和月之暗面在同周招聘具身智能相关岗位，规模较小，主要用于验证模型能否指挥机器人。",
+        "summary": "三家大模型公司同周招聘具身智能岗位，宇树科技营收增70%净利降17%引发机器人价值链重估 虎嗅网。",
+        "quote": "三家大模型公司同周招聘具身智能岗位，宇树科技营收增70%净利降17%引发机器人价值链重估 虎嗅网。",
         "source": "虎嗅网",
         "link": "https://www.huxiu.com/article/4911443.html"
       },
@@ -688,7 +688,7 @@
     }
   },
   "2026-12-06": {
-    "updatedAt": "2026-12-10 21:19 (Asia/Shanghai)",
+    "updatedAt": "2026-12-10 22:18 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "机器人落地突破",
