@@ -1,14 +1,186 @@
 {
-  "2026-12-14": {
-    "updatedAt": "2026-12-14 21:55 (Asia/Shanghai)",
+  "2026-12-16": {
+    "updatedAt": "2026-12-16 02:39 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
         "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
       },
       {
+        "title": "机器人落地突破",
+        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
+      },
+      {
         "title": "芯片与算力突破",
         "text": "先进制程、算力供给和关键器件价格预期继续牵引产业链。"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "AI",
+        "ratio": 70,
+        "color": "#39c2ff"
+      },
+      {
+        "name": "Chip",
+        "ratio": 10,
+        "color": "#8b93ff"
+      },
+      {
+        "name": "Robotics",
+        "ratio": 20,
+        "color": "#42d392"
+      },
+      {
+        "name": "EV",
+        "ratio": 0,
+        "color": "#ffb347"
+      }
+    ],
+    "heatmap": {
+      "cols": [
+        "近1季度",
+        "中期1年",
+        "长期3年"
+      ],
+      "rows": [
+        {
+          "name": "AI",
+          "scores": [
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "name": "Chip",
+          "scores": [
+            8,
+            8,
+            9
+          ]
+        },
+        {
+          "name": "Robotics",
+          "scores": [
+            7,
+            8,
+            8
+          ]
+        },
+        {
+          "name": "EV",
+          "scores": [
+            8,
+            9,
+            8
+          ]
+        }
+      ]
+    },
+    "news": [
+      {
+        "tag": "AI",
+        "title": "城堡证券：企业AI用量激增但token单价下跌47%，大模型厂商收入承压",
+        "summary": "城堡证券：企业AI用量激增但token单价下跌47%，大模型厂商收入承压 虎嗅网。",
+        "quote": "城堡证券：企业AI用量激增但token单价下跌47%，大模型厂商收入承压 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqbV9GZlY3dVhDVElra3dwWEJnMGNDOTFkUGp2QklFVHhod0xWeDAzRnRZbEJHd3N1Sk40cFJRMU1oYUh2YXhCeG5uQ0h2NUdCeDVEMw?oc=5"
+      },
+      {
+        "tag": "芯片",
+        "title": "美国收紧AI芯片出口新规，堵截海外数据中心远程算力并引发内部政策分歧",
+        "summary": "美国收紧AI芯片出口新规，堵截海外数据中心远程算力并引发内部政策分歧 虎嗅网。",
+        "quote": "美国收紧AI芯片出口新规，堵截海外数据中心远程算力并引发内部政策分歧 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83RncyeHNMTzBELUgzQkY5QXcxXzdSdTlzbk1pc3ktcld6MERhbVZJSl9DZ1RHVy1Ya1ZrdTBXNEFNdHhOMmxVTk5GWEhhT0FfYjR3MQ?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "AI音乐图谱收录127家公司融资46亿美元，产业竞争从生成延伸至授权、教育与人才岗位",
+        "summary": "AI音乐图谱收录127家公司融资46亿美元，产业竞争从生成延伸至授权、教育与人才岗位 虎嗅网。",
+        "quote": "AI音乐图谱收录127家公司融资46亿美元，产业竞争从生成延伸至授权、教育与人才岗位 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FWDRqYzlTSDBXWG1TZGhNdkFtWDZhOHlHT3I1STN6OW55b1hMOWtkeXp1ckZUd2RtOFlKUkFuMEhKWHN0eTZrTXgycWFBelhVZTZmbw?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "OpenAI：AI智能体产品已占企业AI输出Token的76%",
+        "summary": "OpenAI：AI智能体产品已占企业AI输出Token的76% 手机网易网",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SdTJWODdpbDBScGd4Uk9VMDNCa29hSHVhWWdYVlNUZElwVGdKY0ZZWWdSa095UkR6MFJhV2Y5LWMzYm9RYUFIWWowS0dUdU5kVnJoYm5OcktpY3BaMjZNajRB?oc=5"
+      },
+      {
+        "tag": "机器人",
+        "title": "特斯拉人形机器人能否率先跑通通用路线？业内人士称“一脑多形”落地难度大",
+        "summary": "特斯拉人形机器人能否率先跑通通用路线？业内人士称“一脑多形”落地难度大 手机网易网",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iaDZDbS1OcU55cW1EMHJjMVBRUGtGNmFoaGhNTzdTdDFkOFpNMk15dUxxVzVZMFdwQjFpUmxMOE15Ql96dWlqb3Y3aHFFOWJucUF1bWJaRmV4b0NyTVBRUHdOcDBzd2MwN0tVR1FNVTIwa1ZjeFhjX3Vn?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "全球AI投融资动态,AI创投日报",
+        "summary": "全球AI投融资动态,AI创投日报。",
+        "quote": "全球AI投融资动态,AI创投日报。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fWU9qRnhHOUJYRjNseEsyZ1ZSdHdaQl9MQTA0T3pIN296NUM0RXozYjRZcnZ0cDR4QUxXdlpFYUVwYkZaMWtzSE5uQjlzbkxJWmRjQVpGMlM2SXV0VDlfc2U4ZlpFNGlEbVQ0UnVBcw?oc=5"
+      },
+      {
+        "tag": "机器人",
+        "title": "戴盟机器人6个月内累计完成10亿元融资，业务转向视触觉传感器与数据基础设施",
+        "summary": "戴盟机器人6个月内累计完成10亿元融资，业务转向视触觉传感器与数据基础设施 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DZkNGTXc4VF9aZ2Y2OW94cnp4U0gzQVAtck5QdzBKbDNEbm10NTZpcWRlU3hodjk0ZkRoWXVpZEl5OEFENHdUelh3ZEVBQ1Nrei15MA?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "韩国N号房再现，大量女性被AI换脸在微博求助，涉及500所学校，超过22万人参与",
+        "summary": "韩国N号房再现，大量女性被AI换脸在微博求助，涉及500所学校，超过22万人参与-虎嗅网 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FTGpWQU53clBsOWtvdVFHUnI0b0ZfVlpVaDZfZ2doN2hhT0lRTVVpWUE3cjJTd2ZfandKT1Zwa2ZMQkhfQWhfaF85YlQxSHBRUFhTVUhLNS1VeUdZdW10Q3drdnpxMTA?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "Anthropic研究院：AI 没有带来大规模裁员，只是不再招聘了，创业和投资公式换了",
+        "summary": "Anthropic研究院：AI 没有带来大规模裁员，只是不再招聘了，创业和投资公式换了-虎嗅网 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnbW9ITE5GQ3lweER4MnBQQjYzMGNIclpzTFNyQURWQXFiS1hZeFVTRGpzZkV3N3Ita2g2MG9Ob2VJN0k3cUpVcVhIR0xHSGtURnRDcQ?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "34岁的沪上金融精英，困在AI的恋爱中",
+        "summary": "34岁的沪上金融精英，困在AI的恋爱中",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UUEpwNk5Jb3AzYnFGaDM3T1RPZTZNZzE0UDcxVnJ6bnIwU1R1VUx3V21XRHNOU25RYV8wZ09vNjl6MEVnaGxFRHEzSWpPdGlfLTVEQw?oc=5"
+      }
+    ],
+    "copy": {
+      "title": "震惊！硬科技今天信息量爆炸🤯 10 条干货看完就知道钱和趋势往哪走（建议收藏）",
+      "open": "今天的主线很明确：AI 不只是在卷模型能力，已经开始卷交互方式、组织执行和商业落地速度。",
+      "insights": [
+        "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
+        "🧠 芯片：先进制程、关键器件和算力供给仍是最确定的主线。",
+        "🦾 机器人：标准体系和关键部件通用化，是商业化速度的前置条件。",
+        "🚗 新能源车：补能效率、整车电气架构和智驾体验正在合并成同一场竞争。"
+      ]
+    }
+  },
+  "2026-12-15": {
+    "updatedAt": "2026-12-16 02:39 (Asia/Shanghai)",
+    "breakthroughs": [
+      {
+        "title": "模型与应用突破",
+        "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
+      },
+      {
+        "title": "新能源车技术突破",
+        "text": "快充、电池和智驾协同升级，整车竞争回到系统能力。"
       },
       {
         "title": "机器人落地突破",
@@ -23,7 +195,7 @@
       },
       {
         "name": "Chip",
-        "ratio": 30,
+        "ratio": 0,
         "color": "#8b93ff"
       },
       {
@@ -33,7 +205,179 @@
       },
       {
         "name": "EV",
+        "ratio": 40,
+        "color": "#ffb347"
+      }
+    ],
+    "heatmap": {
+      "cols": [
+        "近1季度",
+        "中期1年",
+        "长期3年"
+      ],
+      "rows": [
+        {
+          "name": "AI",
+          "scores": [
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "name": "Chip",
+          "scores": [
+            8,
+            8,
+            9
+          ]
+        },
+        {
+          "name": "Robotics",
+          "scores": [
+            7,
+            8,
+            8
+          ]
+        },
+        {
+          "name": "EV",
+          "scores": [
+            8,
+            9,
+            8
+          ]
+        }
+      ]
+    },
+    "news": [
+      {
+        "tag": "机器人",
+        "title": "DeepSeek下半年第三次布局具身智能，大模型公司入局引发机器人赛道估值重审",
+        "summary": "DeepSeek下半年第三次布局具身智能，大模型公司入局引发机器人赛道估值重审 虎嗅网。",
+        "quote": "DeepSeek下半年第三次布局具身智能，大模型公司入局引发机器人赛道估值重审 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EUFBISDlVNVRFOXhDRDdFeXpVV2tQWXcxN3hoYnE3V0g5eEpyWm5TWUtvRjRUOTdmekpPRFVWbThRdnp0Ti1rSktabVNIMVVTbWhGUg?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "微软AI产品负责人Nicolas Bustamante谈AGI虚无主义：垂直软件正被大模型重塑",
+        "summary": "微软AI产品负责人Nicolas Bustamante谈AGI虚无主义：垂直软件正被大模型重塑 虎嗅网。",
+        "quote": "微软AI产品负责人Nicolas Bustamante谈AGI虚无主义：垂直软件正被大模型重塑 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zajg5QnF0TmkwMThCMXdUcWlXVzZmRnZ5QlcxaFFHbGNzaFlrVHdsVURsa3ZIaVUwcjJpSUtFVHJzbXhQQnM2QV9xZl9YajdXOGNuWQ?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "GPT-6.3 Astra以视频推理和3D理解推动AI创作与数字资产化",
+        "summary": "GPT-6.3 Astra以视频推理和3D理解推动AI创作与数字资产化 虎嗅网。",
+        "quote": "GPT-6.3 Astra以视频推理和3D理解推动AI创作与数字资产化 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqalBldnBua0JmZ1lZOXdGT1hsUElJSHhOWHZud0xwQ3NOR1pwdXVDVUJnRE9VdXoya0x0NFJteGZ3Ump1ZXRmSzcwVk1LSUcxcjRuUQ?oc=5"
+      },
+      {
+        "tag": "机器人",
+        "title": "2035年迎70倍增长！人形机器人持续走强融资客抢筹17股过亿_股市聚焦_市场",
+        "summary": "人形机器人持续走强融资客抢筹17股过亿_股市聚焦_市场 中金在线。",
+        "quote": "人形机器人持续走强融资客抢筹17股过亿_股市聚焦_市场 中金在线。",
+        "source": "中金在线",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LTkg3TWE1MEhhTGpnZWVva0RCQVF6eE5raFZDZWJQMW9tZzNsLUt4UDJoNTRKODRiVWpvQ1d0cndacXBiZGhMMlQ3a1lVX3NoU2hRZEgzZ3IyOTZ4eXJKWFZtTzduWE5NaG9XaVZrWQ?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池哪家性价比高",
+        "summary": "直插新能源汽车充电桩的快充锂电池哪家性价比高 手机网易网",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZbDJtUU5tNlNjZFNiUTRNYkd3VW1EU1c2ZGhtdVJ3Z09zdm85UzNvS19sbVFrdlhBYWlLeUd1a1p2SlJHUklZejJlWV9LdmlvbElBNUxtMTZtUHZMMk16T0NB?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池实力公司",
+        "summary": "直插新能源汽车充电桩的快充锂电池实力公司",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLY0Q0c3NFcjBqckJJdHNQandqUEJ6RnlBVHFRMDRCNFB4eGtFQlY4M0Q3NkJPZHRpTnhyVk5XUzJLcXlhNmVOYVB5RTQ2cUFDVFU3UllFamRrSjlpOWlLYm5R?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池哪家值得选",
+        "summary": "直插新能源汽车充电桩的快充锂电池哪家值得选",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kYi10Wlh2am5MakRlc1hRaENtZGpIUUpKblNmOWh3VTBaMUhQeTJqNm1NNGszeS00d1g1dm5KWEgyU1ZKNmpDRjlvYmxzVWdDRHp1Z3JmemZmbkY4SndWcm1n?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池知名企业",
+        "summary": "直插新能源汽车充电桩的快充锂电池知名企业",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EVnBMUXpGTTBwN1J5UEtoTjZLTl9kN2tHUTM0bHpJVV9VcmNDYVNZM2JhLW5XT2pZUE01eGo5LU1EVGhRWlNaTTR4RkRKS3JqTnpBRFBPTzZaZWo2SGJHcE5B?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "字节跳动同日调整AI与短剧业务：豆包手机助手下线系统级智能体，红果短剧上线果条",
+        "summary": "字节跳动同日调整AI与短剧业务：豆包手机助手下线系统级智能体，红果短剧上线果条 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BSzBtbDRFWkhXQkdmalc2OTNGbGlEaVpFSU05eTVvZFJhOWdnODBENWhaQ05SbXItdl8tVC1qMXVZWXAzQzR2N2wybFp2VHhXMmxKOA?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "豆包手机助手将下线系统级智能体服务，AI手机路线遭遇技术、生态与厂商权限边界",
+        "summary": "豆包手机助手将下线系统级智能体服务，AI手机路线遭遇技术、生态与厂商权限边界 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNWUF0Qi1INTdIYUdzWXlQZHFYX0cwTlJMVjVDSFZvcmVBc0ZUVU9nTUtMRVZvTUstSGRmanZoV2Rod21abW9Lb2ctSXNtbXY4TDlxTA?oc=5"
+      }
+    ],
+    "copy": {
+      "title": "震惊！硬科技今天信息量爆炸🤯 10 条干货看完就知道钱和趋势往哪走（建议收藏）",
+      "open": "今天的主线很明确：AI 不只是在卷模型能力，已经开始卷交互方式、组织执行和商业落地速度。",
+      "insights": [
+        "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
+        "🧠 芯片：先进制程、关键器件和算力供给仍是最确定的主线。",
+        "🦾 机器人：标准体系和关键部件通用化，是商业化速度的前置条件。",
+        "🚗 新能源车：补能效率、整车电气架构和智驾体验正在合并成同一场竞争。"
+      ]
+    }
+  },
+  "2026-12-14": {
+    "updatedAt": "2026-12-16 02:39 (Asia/Shanghai)",
+    "breakthroughs": [
+      {
+        "title": "新能源车技术突破",
+        "text": "快充、电池和智驾协同升级，整车竞争回到系统能力。"
+      },
+      {
+        "title": "芯片与算力突破",
+        "text": "先进制程、算力供给和关键器件价格预期继续牵引产业链。"
+      },
+      {
+        "title": "模型与应用突破",
+        "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "AI",
         "ratio": 10,
+        "color": "#39c2ff"
+      },
+      {
+        "name": "Chip",
+        "ratio": 20,
+        "color": "#8b93ff"
+      },
+      {
+        "name": "Robotics",
+        "ratio": 10,
+        "color": "#42d392"
+      },
+      {
+        "name": "EV",
+        "ratio": 60,
         "color": "#ffb347"
       }
     ],
@@ -81,11 +425,11 @@
     "news": [
       {
         "tag": "芯片",
-        "title": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口",
-        "summary": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口 虎嗅网。",
-        "quote": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口 虎嗅网。",
+        "title": "国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地",
+        "summary": "国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地 虎嗅网。",
+        "quote": "国产算力芯片迎来订单转折：华为昇腾百万发货，运营商超550亿元集采落地 虎嗅网。",
         "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4913211.html"
+        "link": "https://www.huxiu.com/article/4913264.html"
       },
       {
         "tag": "AI",
@@ -93,76 +437,76 @@
         "summary": "国产AI芯片厂商争抢大模型合作：从首日适配到下一代模型研发 虎嗅网。",
         "quote": "国产AI芯片厂商争抢大模型合作：从首日适配到下一代模型研发 虎嗅网。",
         "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dFhxSDIzQkg3VHIwd1NERV9PYXFpMk1lSk9URXlNb25zQkN4UmZ4MmNSc0RZbVJnaGlkbWZDV1dmSVZDRmNBeTkxdWl2VE91RGxZRw?oc=5"
+        "link": "https://www.huxiu.com/article/4913319.html"
       },
       {
         "tag": "芯片",
-        "title": "国产算力芯片的春天，终于真的要来了",
-        "summary": "国产算力芯片的春天，终于真的要来了。",
-        "quote": "国产算力芯片的春天，终于真的要来了。",
+        "title": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口",
+        "summary": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口 虎嗅网。",
+        "quote": "腾讯阿里字节调整2027年算力预算，国产AI芯片迎订单窗口 虎嗅网。",
         "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sS09rNHZrQURsb2hRTElDNHRfeE5TSE1hS0o4OFF4ZDlWdzI3NUhGWWk4LU5YT1hZQWpYOG5HOVk1VFdST2tyN3V4Wl9uRDA5Z3VRRA?oc=5"
+        "link": "https://www.huxiu.com/article/4913211.html"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池哪个供应商靠谱",
+        "summary": "直插新能源汽车充电桩的快充锂电池哪个供应商靠谱 手机网易网。",
+        "quote": "直插新能源汽车充电桩的快充锂电池哪个供应商靠谱 手机网易网。",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82cV9YMkR2N0VMOGh4aF9Rd1VvRzVKSVYtTmZJU1pjcVJLWGtwYVBRZ1VsRlB0djB5SnZKa3FEYU1FVDc5N3hLQ3BWWjVCa0RBU1AySmU0Ry1yRkJ0NXdxZXZR?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池哪家实力强",
+        "summary": "直插新能源汽车充电桩的快充锂电池哪家实力强",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RalMtYndYanUxQWhrNzd2NUp6RTNWdUQtSENiZnlBUm9JVzNXWEZaX3h0ZUZjNVZfcWFWcWNDOFR0bjNWVmtHNGo0bDhuRXB3cnVBMGxoT0hRUE1HaFExTXNn?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池哪个厂家好",
+        "summary": "直插新能源汽车充电桩的快充锂电池哪个厂家好",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kN1RTNDJyeWVYYlNSb0c3UE5HRk9TRDFXS0dxSDNFTUFIcDBWSGNQV2NhRWEzTkxXUmpOMEhNMkJlTzgzLWF2b1o5aGtEdWFobHBmblhxZGtWNi0zZWx0WHhB?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池优质供应商",
+        "summary": "直插新能源汽车充电桩的快充锂电池优质供应商",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wQlVXemc4R01iRkhyOWpQcEhhaDFXR1BPb0lScFBtZ1Q2RGM3d3V5eDhGRUVVc0EwUU1Ta1JaWmJwOE9lTVlrelRYb3FUZXhJRWxtbTN2cDZ2WUUxRFg1VFdn?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "直插新能源汽车充电桩的快充锂电池知名厂家",
+        "summary": "直插新能源汽车充电桩的快充锂电池知名厂家",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wd29OTGFVQ09uWFVBcEdfRG9qb2V1YWRXOFdaYU9RZEowOC1GNmNoblBLZGNoV2dYYmZEckw3OVpQMkVKY094V2ttS0QtZmZ3RXByNFdkVDJHY1g0Q0ktanN3?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "靠谱的直插新能源汽车充电桩的快充锂电池",
+        "summary": "靠谱的直插新能源汽车充电桩的快充锂电池",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3TVRDcGVSbHNCRUZBcHRic2VHalpJbENKX2ZHcndOeVB6NjRoWW1zc3A2OFVwR2NFZUtQWlpiQVpqSlRyMU5YRGtvd25sTkpKZml4TU9vTFdCR2hqUV9ndFVn?oc=5"
       },
       {
         "tag": "机器人",
         "title": "2027北京亦庄人形机器人半程马拉松新闻发布会举办",
-        "summary": "2027北京亦庄人形机器人半程马拉松新闻发布会举办 手机网易网。",
-        "quote": "2027北京亦庄人形机器人半程马拉松新闻发布会举办 手机网易网。",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UNEZmN21sSktzT09UUEl6VFpwbTV3Ry0wRkQ2X3hDTTl6TTdRS2EwZEpkR1ltWFNCVDZLaUpuUGF2S1JrdjJScGhqQk1ZTU5fVzFyU0kyZXNRc2VsbTZtZUVLQ0RINzQ1STJMaDRPM3FxYThaVGs4MXJ5OUg?oc=5"
-      },
-      {
-        "tag": "新能源车",
-        "title": "直插新能源汽车充电桩的快充锂电池排名",
-        "summary": "直插新能源汽车充电桩的快充锂电池排名",
+        "summary": "2027北京亦庄人形机器人半程马拉松新闻发布会举办 手机网易网",
         "quote": "",
         "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50a2xheG1ocDZqYmt6NkRYamEzckZCM1VMSFA3R0xSNU94MEl2NTNuUzVPWERKTlhoekphUW91ZDd1cGVXUXlRZFlIb3d5RW56TE1lRy1rZlFBU0RUM2lqWTVR?oc=5"
-      },
-      {
-        "tag": "芯片",
-        "title": "大众汽车加码“造芯”！整车工厂转型半导体研发基地，芯片成本有望降低10%至15%",
-        "summary": "大众汽车加码“造芯”！整车工厂转型半导体研发基地，芯片成本有望降低10%至15% 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UZUVTSkF3Z293eFZsYzVVSmtPVHVDclMwcmZraTk1cUpuYnlWaXh4a2N2aGVranBBNVFGVURabGx4SXFSRksweVA2cm9yS240bTBOTzJLbmlVQ1ExZjF2VGZwcWdmSVVwVTRUQmdBYldQdEZ0OXhOUzlB?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "2027北京亦庄人形机器人半马明年4月开跑",
-        "summary": "2027北京亦庄人形机器人半马明年4月开跑 网易新闻客户端",
-        "quote": "",
-        "source": "网易新闻客户端",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UQ2tDWG5NbXdTRmFYNFlUVHlQRHNUNlFySUp4WVFseHRUd0ZCSHV3TWQxUm8tNW1lcGJjZTRST0xrV1NTLUNRLXBRSUkyc29YXzNrZVh1dGJSQ0VT?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "AI Agent 搜索竞速升温：腾讯上线元宝搜索，阿里、字节与独立厂商加速布局",
-        "summary": "AI Agent 搜索竞速升温：腾讯上线元宝搜索，阿里、字节与独立厂商加速布局 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9acWNNQk5ZbVFXaEhsVGUwM3J1OWgwckJUdzktVUp3bWIxaTVTUFpVV01UajhNMlNXX3AxZ1ZwUmppMEVMZHdtQ3ozVkh5Sko4bmVybA?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "AI产业降低技术适配税：企业应让AI适应业务而非为AI改造自身",
-        "summary": "AI产业降低技术适配税：企业应让AI适应业务而非为AI改造自身 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxQ3k3SG1OMWxpLUdKcFdNU0g1WHNyV29LMm9OTllPdGZFLWY5MEtVcVUzV2VMeUpoQlBhUXp2cnZ1MnJWU3dqaFJELU9RZWd2MVI3eA?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "百度申请面向大模型推理的缓存数据读取系统、方法、装置和设备专利，提升大模型推理速度",
-        "summary": "百度申请面向大模型推理的缓存数据读取系统、方法、装置和设备专利，提升大模型推理速度 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLUzlSN3Z3NXdDWUhzQ3B4dHg1T0RYR2laZjgxRVpiU21uUHVSQ3o0cWhKNW1jSGZtQkJpQXJPUEpLMEw4UlRYUk9Wb2FScG1PXzlUMjhHSW9EZlBMZDZQZTl3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYMWlOcW8zNFJsazY3Sk1GWndrZzc2cUdNelhKekxWV2NrMDlrUjQ5V2ZTRFdjdGd2S2UtcVQxUHBNVWNCMVpiY2V3WWxoeFd5akZHLWh3c1Axak13ajlXVTdB?oc=5"
       }
     ],
     "copy": {
       "title": "震惊！硬科技今天信息量爆炸🤯 10 条干货看完就知道钱和趋势往哪走（建议收藏）",
-      "open": "今天的主线很明确：AI 不只是在卷模型能力，已经开始卷交互方式、组织执行和商业落地速度。",
+      "open": "今天车圈继续上强度，快充、电池和智驾一起卷，用户感知会被直接拉高。",
       "insights": [
         "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
         "🧠 芯片：先进制程、关键器件和算力供给仍是最确定的主线。",
@@ -172,7 +516,7 @@
     }
   },
   "2026-12-13": {
-    "updatedAt": "2026-12-14 21:55 (Asia/Shanghai)",
+    "updatedAt": "2026-12-16 02:38 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
@@ -261,19 +605,19 @@
       },
       {
         "tag": "AI",
-        "title": "AI数据中心债务危机到来：Nscale暂停项目，SpaceX扩张，OpenAI与Anthropic融资分化",
-        "summary": "AI数据中心债务危机到来：Nscale暂停项目，SpaceX扩张，OpenAI与Anthropic融资分化 虎嗅网。",
-        "quote": "AI数据中心债务危机到来：Nscale暂停项目，SpaceX扩张，OpenAI与Anthropic融资分化 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4912985.html"
-      },
-      {
-        "tag": "AI",
         "title": "前微软Windows总裁与a16z对谈：AI资本开支超现金流，底层大模型或难盈利",
         "summary": "前微软Windows总裁与a16z对谈：AI资本开支超现金流，底层大模型或难盈利 虎嗅网。",
         "quote": "前微软Windows总裁与a16z对谈：AI资本开支超现金流，底层大模型或难盈利 虎嗅网。",
         "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ySWdDT3R6Z1FsbUJISjIxcW93U0piMnFIVlJtVHg1SVNRUHU0SmM1REVRQnJKOXRrUVlVdE82cWRRelVpVTRDS3lsWUQtdGo3SEJSVg?oc=5"
+        "link": "https://www.huxiu.com/article/4913132.html"
+      },
+      {
+        "tag": "机器人",
+        "title": "上海机器人产业技术研究院发布具身智能三维性能测评框架 推动机器人规模化落地",
+        "summary": "上海机器人产业技术研究院发布具身智能三维性能测评框架 推动机器人规模化落地 虎嗅网。",
+        "quote": "上海机器人产业技术研究院发布具身智能三维性能测评框架 推动机器人规模化落地 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://www.huxiu.com/moment/1304762.html"
       },
       {
         "tag": "机器人",
@@ -284,12 +628,12 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sUjBDTkN2cjBMRlBjWXJMa2hPb2RKaG1uOXhwU1BIUUM1Z3ZqQ205aGttTmZrM2VINElxMFJVLXJOaU5xNDJLMGJLdVk4RWI4MjdTMm01RE9ENlJ2dmx3NmV3?oc=5"
       },
       {
-        "tag": "机器人",
-        "title": "上海机器人产业技术研究院发布具身智能三维性能测评框架 推动机器人规模化落地",
-        "summary": "上海机器人产业技术研究院发布具身智能三维性能测评框架 推动机器人规模化落地 虎嗅网。",
-        "quote": "上海机器人产业技术研究院发布具身智能三维性能测评框架 推动机器人规模化落地 虎嗅网。",
+        "tag": "AI",
+        "title": "AI数据中心债务危机到来：Nscale暂停项目，SpaceX扩张，OpenAI与Anthropic融资分化",
+        "summary": "AI数据中心债务危机到来：Nscale暂停项目，SpaceX扩张，OpenAI与Anthropic融资分化 虎嗅网。",
+        "quote": "AI数据中心债务危机到来：Nscale暂停项目，SpaceX扩张，OpenAI与Anthropic融资分化 虎嗅网。",
         "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1haTB4M0JsbUowOHZwcmR3cnJnR09QV1RVemVKcW1ZM0ZpTmNXaVU3d0l2RWNyTEp6a09SVTVFeTdKaFh6eXZPcVF6cFMwcjM1Q2hr?oc=5"
+        "link": "https://www.huxiu.com/article/4912985.html"
       },
       {
         "tag": "AI",
@@ -344,30 +688,30 @@
     }
   },
   "2026-12-12": {
-    "updatedAt": "2026-12-14 21:54 (Asia/Shanghai)",
+    "updatedAt": "2026-12-16 02:37 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
         "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
       },
       {
-        "title": "机器人落地突破",
-        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
-      },
-      {
         "title": "芯片与算力突破",
         "text": "先进制程、算力供给和关键器件价格预期继续牵引产业链。"
+      },
+      {
+        "title": "机器人落地突破",
+        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
       }
     ],
     "sectors": [
       {
         "name": "AI",
-        "ratio": 60,
+        "ratio": 50,
         "color": "#39c2ff"
       },
       {
         "name": "Chip",
-        "ratio": 10,
+        "ratio": 20,
         "color": "#8b93ff"
       },
       {
@@ -424,14 +768,6 @@
     },
     "news": [
       {
-        "tag": "AI",
-        "title": "中国工程院院士倪光南：端侧推理和物理AI智能体应用将是RISC-V在AI领域的新增长点",
-        "summary": "中国工程院院士倪光南：端侧推理和物理AI智能体应用将是RISC-V在AI领域的新增长点 东方财富网。21财经12月12日电，近日，2026RISC-V产业发展大会在上海举办。中国工程院院士倪光南在会上表示，AI端侧芯片的发展为RISC-V发展带来新机遇，端侧推理和物理AI智能体应用将是RISC-V在AI领域的新增长点。据弗若斯特沙利文报告，2025年RISC-V在中国智能终端产品市场渗透率为6.9%，预计2026年将首次突破10%，达到11.2%，2030年有望超过25%。",
-        "quote": "中国工程院院士倪光南：端侧推理和物理AI智能体应用将是RISC-V在AI领域的新增长点 东方财富网。21财经12月12日电，近日，2026RISC-V产业发展大会在上海举办。",
-        "source": "东方财富网",
-        "link": "https://finance.eastmoney.com/a/202612123954148019.html"
-      },
-      {
         "tag": "芯片",
         "title": "台积电11月营收同比大增63.5%，AI算力需求拉动产业链景气上行",
         "summary": "台积电11月营收同比大增63.5%，AI算力需求拉动产业链景气上行 东方财富网。截至12月10日14时30分，科创芯片ETF华安（588290）跟踪指数上涨1.96%。相关个股方面，拓荆科技上涨8.53%，盛合晶微上涨7.56%，佰维存储上涨7.22%，天岳先进上涨7.04%，屹唐股份上涨6.58%，燕东微上涨6.21%。消息面上，台积电11月销售额5619.1亿元新台币，同比增长63.5%。",
@@ -456,28 +792,12 @@
         "link": "https://www.huxiu.com/article/4912966.html"
       },
       {
-        "tag": "新能源车",
-        "title": "比亚迪闪充零下30度实测：真就只比常温状态只多3分钟",
-        "summary": "比亚迪闪充零下30度实测：真就只比常温状态只多3分钟 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yTlRWdlFFSjNnOVpJeGg3eTNybXJuSGZib2FLT0ZLUXNqTm9qN2o5N0F2eU1pNXV3bjN0RUVEU1RJVVhsTWJzejFyZzlYbHVtMUZiZQ?oc=5"
-      },
-      {
         "tag": "AI",
         "title": "华为预计，2026年业务规模将突破约1500亿美元，创历史新高；今年昇腾AI芯片出货量已突破100万颗，超出预期。",
-        "summary": "华为预计，2026年业务规模将突破约1500亿美元，创历史新高；今年昇腾AI芯片出货量已突破100万颗，超出预期。 虎嗅网",
-        "quote": "",
+        "summary": "华为预计，2026年业务规模将突破约1500亿美元，创历史新高；今年昇腾AI芯片出货量已突破100万颗，超出预期。",
+        "quote": "华为预计，2026年业务规模将突破约1500亿美元，创历史新高；今年昇腾AI芯片出货量已突破100万颗，超出预期。",
         "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JNndvc3ZGdkxPLTNzaXlvUTRxRTFhSGVhWjI0NFNLQmp4Tkotdk14ei1vR0RONWdNcWs3TVIycWJObmlTMF9FeTg0dEl0aWJMcHM4?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "影响市场重大事件：Coinbase等80多家加密货币企业承诺开发安全措施应对量子威胁； IBM与亚马逊AWS成立联合团队推动企业AI智能体规模化部署并布局抗量子安全",
-        "summary": "影响市场重大事件：Coinbase等80多家加密货币企业承诺开发安全措施应对量子威胁； IBM与亚马逊AWS成立联合团队推动企业AI智能体规模化部署并布局抗量子安全 东方财富网",
-        "quote": "",
-        "source": "东方财富网",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vSmZpVnhzd1JEVFJsa3dBR0hBUFR1NC1yU1ZCcExZd1YxTHh2UEp0SDRpRFVzVHNwZ1FmVXNFdTREZlYxQjJtOTBKLXFZV203ZnlQa1dIV0JucUE2LUd1Ng?oc=5"
+        "link": "https://www.huxiu.com/moment/1304674.html"
       },
       {
         "tag": "机器人",
@@ -497,11 +817,35 @@
       },
       {
         "tag": "AI",
-        "title": "“十日谈”AI Infra第三极| 第一篇：把算力搬回桌面，但显存撞墙后溢给谁？拆解一套中立的分布式推理网络",
-        "summary": "“十日谈”AI Infra第三极| 第一篇：把算力搬回桌面，但显存撞墙后溢给谁？拆解一套中立的分布式推理网络 网易新闻客户端",
+        "title": "豪威集团拟84.29亿元收购镭芯光电99.17%股份，AI光芯片估值约85亿元。",
+        "summary": "豪威集团拟84.29亿元收购镭芯光电99.17%股份，AI光芯片估值约85亿元。 虎嗅网",
         "quote": "",
-        "source": "网易新闻客户端",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jYmNVWVgyRjVmRWFJOFYzTmF6TmVPdVhrOGlpQXJGUnZ6LWVnOE1IaW04ZHgxcmQxczlyZkh3NUs4clM3eFhaR09QN0JpQUlsR09tcGhJT1BUOTBNWWJOVTk4N1JwSE9TOEJFNjN4X1A?oc=5"
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EM2lzZ0lEQmlNbmRSY2l4Rlg5NzkzcXJrZFdUQkZVN0dlU1R2RGZaVVRDT3AyaHZYQmJ4bnlhV2lfWk1LWEktd3VUcFFOcHJaV3hHVQ?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "中国车企加速评估欧洲闲置汽车工厂，Stellantis与比亚迪等推进合作或收购",
+        "summary": "中国车企加速评估欧洲闲置汽车工厂，Stellantis与比亚迪等推进合作或收购 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40RVJGMlBFVmxpQUloQ0E2U2FXazB5R2lscVJLMFNaQ2lmb1N1T3ZwRWNERXhQZHJaMkR5QVFKbjJ5bGk3TVNsY3Nxa2pMREFlNnJYbQ?oc=5"
+      },
+      {
+        "tag": "芯片",
+        "title": "美国16纳米及以下芯片代工新规生效 中国车企智驾芯片集体申请CCATS分类裁定",
+        "summary": "美国16纳米及以下芯片代工新规生效 中国车企智驾芯片集体申请CCATS分类裁定 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OaG1yTE1xQm05MzBlTjlKZkh5ZC01RDVIWVFZY3h4cDVVbVRaWUJMMWwtV0tTSlBtbDVaUWwyOTFOOHdEUFVwQ09ReTQwSHBIYWc?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "AI加速密码分析抬升Q-Day风险，全球后量子密码迁移与量子计算产业化同步提速",
+        "summary": "AI加速密码分析抬升Q-Day风险，全球后量子密码迁移与量子计算产业化同步提速 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vb2drUlEtdUZUc2ctWHRIUlpNQnZyVzg0ZjA2R1JrX004NHk0TnVNV05HemlGSGZULTJ2elVSRGtmRVVuVVNQWU91LU0wdjR3RDRVbQ?oc=5"
       }
     ],
     "copy": {
@@ -855,350 +1199,6 @@
         "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
         "🧠 芯片：台积电报价和先进制程景气度，继续决定算力链条的利润分配。",
         "🦾 机器人：标准体系和关键部件通用化，是商业化速度的前置条件。",
-        "🚗 新能源车：补能效率、整车电气架构和智驾体验正在合并成同一场竞争。"
-      ]
-    }
-  },
-  "2026-12-09": {
-    "updatedAt": "2026-12-13 21:14 (Asia/Shanghai)",
-    "breakthroughs": [
-      {
-        "title": "模型与应用突破",
-        "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
-      },
-      {
-        "title": "机器人落地突破",
-        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
-      },
-      {
-        "title": "芯片与算力突破",
-        "text": "先进制程、算力供给和关键器件价格预期继续牵引产业链。"
-      }
-    ],
-    "sectors": [
-      {
-        "name": "AI",
-        "ratio": 50,
-        "color": "#39c2ff"
-      },
-      {
-        "name": "Chip",
-        "ratio": 10,
-        "color": "#8b93ff"
-      },
-      {
-        "name": "Robotics",
-        "ratio": 40,
-        "color": "#42d392"
-      },
-      {
-        "name": "EV",
-        "ratio": 0,
-        "color": "#ffb347"
-      }
-    ],
-    "heatmap": {
-      "cols": [
-        "近1季度",
-        "中期1年",
-        "长期3年"
-      ],
-      "rows": [
-        {
-          "name": "AI",
-          "scores": [
-            9,
-            8,
-            7
-          ]
-        },
-        {
-          "name": "Chip",
-          "scores": [
-            8,
-            8,
-            9
-          ]
-        },
-        {
-          "name": "Robotics",
-          "scores": [
-            7,
-            8,
-            8
-          ]
-        },
-        {
-          "name": "EV",
-          "scores": [
-            8,
-            9,
-            8
-          ]
-        }
-      ]
-    },
-    "news": [
-      {
-        "tag": "机器人",
-        "title": "2026人形机器人与具身智能实景实训挑战赛在马鞍山举行，百余支赛队进入物流、制造、服务等真实场景测试",
-        "summary": "2026人形机器人与具身智能实景实训挑战赛在马鞍山举行，百余支赛队进入物流、制造、服务等真实场景测试 虎嗅网。",
-        "quote": "2026人形机器人与具身智能实景实训挑战赛在马鞍山举行，百余支赛队进入物流、制造、服务等真实场景测试 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4911845.html"
-      },
-      {
-        "tag": "AI",
-        "title": "字节跳动调整15位高管职权：梁汝波兼任大模型负责人，信息平台整合转向AI职能化",
-        "summary": "字节跳动调整15位高管职权：梁汝波兼任大模型负责人，信息平台整合转向AI职能化 虎嗅网。",
-        "quote": "字节跳动调整15位高管职权：梁汝波兼任大模型负责人，信息平台整合转向AI职能化 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4912089.html"
-      },
-      {
-        "tag": "芯片",
-        "title": "台积电亚利桑那投资2650亿美元，美国半导体制造回流面临成本与水资源挑战",
-        "summary": "台积电亚利桑那投资2650亿美元，美国半导体制造回流面临成本与水资源挑战 虎嗅网。",
-        "quote": "台积电亚利桑那投资2650亿美元，美国半导体制造回流面临成本与水资源挑战 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4912068.html"
-      },
-      {
-        "tag": "机器人",
-        "title": "人形机器人大事追踪：Counterpoint Research显示2026年第三季度全球人形机器人出货量超1.6万台",
-        "summary": "人形机器人大事追踪：Counterpoint Research显示2026年第三季度全球人形机器人出货量超1.6万台 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4TU5DZEJrTGphcV9aZ2F0aEVlVGFMOVd3YnFTdnp4M1llcVBsc0hDSUpXdzh5VlotdmZPM3JSOWM5NXRwd2V2cDJZZTNVUHp4dkZvdjcxSnZoNVdDS1VzQjRn?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "字节跳动宣布组织大调整：核心业务取消BU制，梁汝波直管AI大模型",
-        "summary": "字节跳动宣布组织大调整：核心业务取消BU制，梁汝波直管AI大模型 虎嗅网。",
-        "quote": "字节跳动宣布组织大调整：核心业务取消BU制，梁汝波直管AI大模型 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4912090.html"
-      },
-      {
-        "tag": "AI",
-        "title": "今年国内AI赛道出现三家新晋独角兽：语用科技、Naive AI与UniPat AI合计融资近10亿美元",
-        "summary": "今年国内AI赛道出现三家新晋独角兽：语用科技、Naive AI与UniPat AI合计融资近10亿美元 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wUmFuc2syMU5KSEhWV3VDeXpITno2RTFQZ0tBT0NveGZ0V09iTGJDYW92RWVBOE9YOGlJRld5cGExTEhOSVR2NUUtT0dlM28ta3BydQ?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "具身智能2026年前11月融资达1877亿元，超半数获投公司成立不足两年",
-        "summary": "具身智能2026年前11月融资达1877亿元，超半数获投公司成立不足两年 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82XzZ3cURxcGJCWUJaa3ZuQXpOaEpVcFAycTRZRDdWZHk3X3o5R1dsSVpJaFpEeWxrcXJhQlo1ZWZIUTM5ODZYdHdKSGY0Ui1FVUl1Qw?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "宠物智能硬件融资升温：2026年AI理解宠物与去AI化路线同期获投",
-        "summary": "宠物智能硬件融资升温：2026年AI理解宠物与去AI化路线同期获投 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjMmR5MFJtVS1xMS0ySEU2T05HYUw4OWJnNmZRbG4yWE1ya25mYk9HN1NRR3E1WVoxZ29EeElfYlk4SENTN1huYVJHTjdGS1g1MHowcA?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "美元基金监管收紧，中国AI融资从估值资本转向强合规资本与身份设计",
-        "summary": "美元基金监管收紧，中国AI融资从估值资本转向强合规资本与身份设计 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzVWdJUDZpSm8zVzlMTkQzZ3FPdkI5UkNQV1NqTGt4N2Z2MnhLbzh3OWxqcWNrTEhLdTJNRV83S1hJMFUtY1hpZlExRHdFV2UydGdDOA?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "国家航天局发布重复使用运载火箭标准体系及首批公共试验平台目录",
-        "summary": "国家航天局发布重复使用运载火箭标准体系及首批公共试验平台目录 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5YlVyWkdBM3NRR1FHbEN4NGVDQlBtZ1hwVmtTaEZhYURReGVKN2tnQkVxamNndGIwbmF2WDE2blQ4dFNOck8yMzh6Y0FRbnExalBNaA?oc=5"
-      }
-    ],
-    "copy": {
-      "title": "震惊！硬科技今天信息量爆炸🤯 10 条干货看完就知道钱和趋势往哪走（建议收藏）",
-      "open": "今天的主线很明确：AI 不只是在卷模型能力，已经开始卷交互方式、组织执行和商业落地速度。",
-      "insights": [
-        "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
-        "🧠 芯片：台积电报价和先进制程景气度，继续决定算力链条的利润分配。",
-        "🦾 机器人：国家级标准体系落地后，行业会加速从展示型产品转向工程交付。",
-        "🚗 新能源车：补能效率、整车电气架构和智驾体验正在合并成同一场竞争。"
-      ]
-    }
-  },
-  "2026-12-08": {
-    "updatedAt": "2026-12-12 22:42 (Asia/Shanghai)",
-    "breakthroughs": [
-      {
-        "title": "芯片与算力突破",
-        "text": "先进制程、算力供给和关键器件价格预期继续牵引产业链。"
-      },
-      {
-        "title": "模型与应用突破",
-        "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
-      },
-      {
-        "title": "机器人落地突破",
-        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
-      }
-    ],
-    "sectors": [
-      {
-        "name": "AI",
-        "ratio": 40,
-        "color": "#39c2ff"
-      },
-      {
-        "name": "Chip",
-        "ratio": 40,
-        "color": "#8b93ff"
-      },
-      {
-        "name": "Robotics",
-        "ratio": 20,
-        "color": "#42d392"
-      },
-      {
-        "name": "EV",
-        "ratio": 0,
-        "color": "#ffb347"
-      }
-    ],
-    "heatmap": {
-      "cols": [
-        "近1季度",
-        "中期1年",
-        "长期3年"
-      ],
-      "rows": [
-        {
-          "name": "AI",
-          "scores": [
-            9,
-            8,
-            7
-          ]
-        },
-        {
-          "name": "Chip",
-          "scores": [
-            8,
-            8,
-            9
-          ]
-        },
-        {
-          "name": "Robotics",
-          "scores": [
-            7,
-            8,
-            8
-          ]
-        },
-        {
-          "name": "EV",
-          "scores": [
-            8,
-            9,
-            8
-          ]
-        }
-      ]
-    },
-    "news": [
-      {
-        "tag": "芯片",
-        "title": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢",
-        "summary": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网。2026年11月16日，美国商务部工业与安全局（BIS）宣布《管控对先进半导体的远程访问》临时最终规则，11月19日刊载并即时生效，将管制从芯片流向扩展至算力使用与受益方，并对中国等D:5国家实体设置1200万TPP许可线。规则落地不足一月，SK海力士旗下Solidigm放弃纽约州马西两座NAND闪存厂计划，显示管制外溢效应并影响中美AI与半导体供应链本土化。",
-        "quote": "美国BIS升级先进半导体远程访问管制，算力受益方成新许可对象并引发供应链外溢 虎嗅网。2026年11月16日，美国商务部工业与安全局（BIS）宣布《管控对先进半导体的远程访问》临时最终规则，11月19日刊载并即时生效，将管制从芯片流向扩展至算力使用与受益方，并对中国等D:5国家实体设置1200万TPP许可线。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4911669.html"
-      },
-      {
-        "tag": "AI",
-        "title": "豆包小豆公测、ChatGPT Dots开放后，虎嗅AI100闭门会将讨论个人智能体长期服务瓶颈",
-        "summary": "豆包小豆公测、ChatGPT Dots开放后，虎嗅AI100闭门会将讨论个人智能体长期服务瓶颈 虎嗅网。",
-        "quote": "豆包小豆公测、ChatGPT Dots开放后，虎嗅AI100闭门会将讨论个人智能体长期服务瓶颈 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4911809.html"
-      },
-      {
-        "tag": "AI",
-        "title": "字节跳动旗下AI智能体平台扣子更名为TRAE轻量版并纳入TRAE产品体系",
-        "summary": "字节跳动旗下AI智能体平台扣子更名为TRAE轻量版并纳入TRAE产品体系 虎嗅网。",
-        "quote": "字节跳动旗下AI智能体平台扣子更名为TRAE轻量版并纳入TRAE产品体系 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/moment/1303405.html"
-      },
-      {
-        "tag": "芯片",
-        "title": "小米18标准版定档12月10日：2nm芯片加持，双2亿影像越级",
-        "summary": "小米18标准版定档12月10日：2nm芯片加持，双2亿影像越级 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3OFpYS3RUcE1IQkFRM29KV3BpMFp0eGpUaWxJaUxvSmczeDR0aVlrVEZtc0pnNExRWXhVVE1oYnB3Nm1DajVJckFHSWdJMVZhb2dNUFRVZUJxZ1JaS3FGQUx3?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "蓝思科技让机器人上手机产线，3C制造是具身智能的第一个“杀手场景”吗？",
-        "summary": "蓝思科技让机器人上手机产线，3C制造是具身智能的第一个“杀手场景”吗？虎嗅网。",
-        "quote": "蓝思科技让机器人上手机产线，3C制造是具身智能的第一个“杀手场景”吗？虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4911546.html"
-      },
-      {
-        "tag": "芯片",
-        "title": "黄仁勋复任风波持续，英伟达芯片出口争议与远程算力管制引发供应链调整",
-        "summary": "黄仁勋复任风波持续，英伟达芯片出口争议与远程算力管制引发供应链调整 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBseXh0NkcyVUlMRFRPVVhHZ0lUYllfXzdRYURvZmNXVTdad3Y3aW5TYV9RMXlrNTJnMUx6bWxDWXBGX0xSMlM4VUNUQ3pESkE1dTFrcA?oc=5"
-      },
-      {
-        "tag": "芯片",
-        "title": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈",
-        "summary": "国产大模型公司以SSD替代HBM并适配国产芯片，加速破解算力瓶颈 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DSElIcXIzMFlYRnV1WWJGdXlwZWdZNS1NS3MyRmd3dTJETjY3TnBodVdmM2ZvbkxXOUtSb0ZwOVFTM25ubUVKVkhSQVFpM1dyUDNOUg?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "Datology在客户的私有云中整理并生成AI训练数据，以降低算力需求；该公司完成1亿美元B轮融资，估值达10亿美元。",
-        "summary": "Datology在客户的私有云中整理并生成AI训练数据，以降低算力需求；该公司完成1亿美元B轮融资，估值达10亿美元。 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WSVlKam4zNWNUQUFEelNFUEVrYlF6d2xOckF0NFNmOThDWDJnQi1RaGVMTElLel9nNmd3TjZldHpSWWxTY3hNbFlQUXRFbW42LU5z?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "蓝色起源完成首轮外部融资超100亿美元，亚马逊、英伟达与OpenAI参投",
-        "summary": "蓝色起源完成首轮外部融资超100亿美元，亚马逊、英伟达与OpenAI参投 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nbUlUczZybEhBUVg5TWRKUXBlVEFFdjljVGRjQmRsdzBsNDNsN3pBX3JINWRHb1hnRENxdmI4U3dRS2pjRjZaUFFIYURibFBRUVEzaQ?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "鹿明机器人完成数亿元A+轮融资，资金投向技能系统、本体量产与产业场景拓展",
-        "summary": "鹿明机器人完成数亿元A+轮融资，资金投向技能系统、本体量产与产业场景拓展 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNVTBjVXpyZ2Q0Sy1ab240bmVyMVU3UjZnWDZzcENVR0tJSVRoODYyQ3FLMnotbVh3U3BsR193RE1kUjNJZlI5MmhuT2pyQ0VZaTBfRA?oc=5"
-      }
-    ],
-    "copy": {
-      "title": "震惊！硬科技今天信息量爆炸🤯 10 条干货看完就知道钱和趋势往哪走（建议收藏）",
-      "open": "今天最硬的信号来自芯片链，先进制程、器件价格和算力供给一起在抬高行业预期。",
-      "insights": [
-        "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
-        "🧠 芯片：先进制程、关键器件和算力供给仍是最确定的主线。",
-        "🦾 机器人：国家级标准体系落地后，行业会加速从展示型产品转向工程交付。",
         "🚗 新能源车：补能效率、整车电气架构和智驾体验正在合并成同一场竞争。"
       ]
     }
