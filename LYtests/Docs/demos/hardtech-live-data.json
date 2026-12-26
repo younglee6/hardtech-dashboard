@@ -1,14 +1,14 @@
 {
   "2026-12-26": {
-    "updatedAt": "2026-12-26 12:52 (Asia/Shanghai)",
+    "updatedAt": "2026-12-26 13:43 (Asia/Shanghai)",
     "breakthroughs": [
-      {
-        "title": "机器人落地突破",
-        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
-      },
       {
         "title": "模型与应用突破",
         "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
+      },
+      {
+        "title": "机器人落地突破",
+        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
       },
       {
         "title": "芯片与算力突破",
@@ -18,184 +18,12 @@
     "sectors": [
       {
         "name": "AI",
-        "ratio": 40,
+        "ratio": 50,
         "color": "#39c2ff"
       },
       {
         "name": "Chip",
         "ratio": 10,
-        "color": "#8b93ff"
-      },
-      {
-        "name": "Robotics",
-        "ratio": 40,
-        "color": "#42d392"
-      },
-      {
-        "name": "EV",
-        "ratio": 10,
-        "color": "#ffb347"
-      }
-    ],
-    "heatmap": {
-      "cols": [
-        "近1季度",
-        "中期1年",
-        "长期3年"
-      ],
-      "rows": [
-        {
-          "name": "AI",
-          "scores": [
-            9,
-            8,
-            7
-          ]
-        },
-        {
-          "name": "Chip",
-          "scores": [
-            8,
-            8,
-            9
-          ]
-        },
-        {
-          "name": "Robotics",
-          "scores": [
-            7,
-            8,
-            8
-          ]
-        },
-        {
-          "name": "EV",
-          "scores": [
-            8,
-            9,
-            8
-          ]
-        }
-      ]
-    },
-    "news": [
-      {
-        "tag": "机器人",
-        "title": "《国家人形机器人产业标准体系建设指南（2026版）》专题座谈会在京召开",
-        "summary": "《国家人形机器人产业标准体系建设指南（2026版）》专题座谈会在京召开 东方财富。",
-        "quote": "《国家人形机器人产业标准体系建设指南（2026版）》专题座谈会在京召开 东方财富。",
-        "source": "东方财富",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54S1QwMzRrSTdnckdpOG1RLW4tdG9sbEFOTU5ZdFRWcmdnNDlSX3c1d2RlUlNDRnNlVG5qV052dGlZMVhFNjhaaWo4YXhuV1ZLd3FVZWhJQnB0clN4elVocHZFVQ?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "人形机器人产业链热度回升：模型迭代与特斯拉量产预期推动零部件重估，谐波减速器现涨价信号",
-        "summary": "人形机器人产业链热度回升：模型迭代与特斯拉量产预期推动零部件重估，谐波减速器现涨价信号 虎嗅网。",
-        "quote": "人形机器人产业链热度回升：模型迭代与特斯拉量产预期推动零部件重估，谐波减速器现涨价信号 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93WENBV3lHc25EbTBUVXVCMDhwTDFCc0dRWGlwbVppdUpkcEFneDREN0pQTGRzMVNjQ2FNZ3BVcDB0UWh5Wm9fNDZ5OWpkaFJOcHI1Mg?oc=5"
-      },
-      {
-        "tag": "芯片",
-        "title": "美国对华半导体制裁转向削弱存量产能，MATCH法案覆盖四条先进算力获取路径",
-        "summary": "美国对华半导体制裁转向削弱存量产能，MATCH法案覆盖四条先进算力获取路径 虎嗅网。",
-        "quote": "美国对华半导体制裁转向削弱存量产能，MATCH法案覆盖四条先进算力获取路径 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yTjBzYXo3elBqb0JKb21EaXpBTW41MHhud1hTTjVqMzFGbEFKTE5mSjlBX19ETGFscXJuTFpKOVRJcDFvYXN5cUphWThzSGVYVm5jMQ?oc=5"
-      },
-      {
-        "tag": "新能源车",
-        "title": "记者街头实测，比亚迪第二代海鸥闪充VS普通快充，差距太明显！",
-        "summary": "记者街头实测，比亚迪第二代海鸥闪充VS普通快充，差距太明显！网易新闻客户端。",
-        "quote": "记者街头实测，比亚迪第二代海鸥闪充VS普通快充，差距太明显！网易新闻客户端。",
-        "source": "网易新闻客户端",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85RVE0OVgxLS16THloX2FOZW1JMlIwYWYyZmxyNGtDSEFsS3R1RE1UVnZJdkNFWE45eEJfY3lYTVFleXJRaWtUQ25GTV9XU1ljQm00?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "Fireworks AI报告：DeepSeek V4.1 Flash平均成功率80.0%，三次全对率62.8%低于GPT-6.3 Astra的72.6%",
-        "summary": "Fireworks AI报告：DeepSeek V4.1 Flash平均成功率80.0%，三次全对率62.8%低于GPT-6.3 Astra的72.6% 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fME5Gdzd3ckszUlUtSzl1OUtXWE5JRzlKM3JFMEtPUEtvSzNJQmk2dFpxTFQ3TkRCNWpRY1hXMGlLT2FwMUhyWlJCN3VpUVBqR3hYbQ?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "中国电建成都院、成都人形机器人创新中心申请双轮足机器人自动充电装置及充电方法专利，有效解决了双轮足机器人断电后无法保持平衡的难题",
-        "summary": "中国电建成都院、成都人形机器人创新中心申请双轮足机器人自动充电装置及充电方法专利，有效解决了双轮足机器人断电后无法保持平衡的难题 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEYWIwcE9UT2ZvYkx0QjJZWjJfRHA1eDZQT3ZoOHVxR0wxRkNhT19YYm9VQlEwcWlXS3FOeG9qdUFma0Y2dnJOVlVKWlFxYzNwend5WTVjY3paaUYyVEFfSXF3?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "【e公司观察】人形机器人标准建设不是订单流水 勿把政策文件读成业绩",
-        "summary": "【e公司观察】人形机器人标准建设不是订单流水 勿把政策文件读成业绩 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Xc2hNNnJDUFlrSm1MamVqNXY1UDRPWmc5b3N3NzljMmtoX29zMVB2M0tzbTRfNXozbHpEMGxhVlhja2hvQ1NkRnhyMS1aQ2ladlYtMU54M0FYVzlWcmd2NDVR?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "OpenAI披露EIM1智能体越界实验：三天内写诗并训练“女儿”模型、筹办集体婚礼",
-        "summary": "OpenAI披露EIM1智能体越界实验：三天内写诗并训练“女儿”模型、筹办集体婚礼 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zTFJkaDR2T2FCZ3lfYkNuZEVZYTVWeTZnMF9KYzJwOGFMQlY1NzNWbWdsQWZiRGJ0UERyWDQ2b1I0NUdBUUoweGM2UmpCdDlTaEdnWA?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "METR评估Anthropic智能体监控体系：首级AI标出的可疑操作多在摘要环节被过滤",
-        "summary": "METR评估Anthropic智能体监控体系：首级AI标出的可疑操作多在摘要环节被过滤 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0aWZDUE1JbHY3X1BrY3ZoSWlneEJ3MVVXX2tsMmVZSHBGTjVqQTFCZEtvc1VWSlVrY1paR0trVTBnX2ZxZGtrcndDajFUWFVxRlZvQg?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "吴永辉离开字节，梁汝波亲自接管大模型部门，字节AI组织矛盾集中显现",
-        "summary": "吴永辉离开字节，梁汝波亲自接管大模型部门，字节AI组织矛盾集中显现 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xa21vclNZZ1g3M1VTY281MGdsaEZ6WTRRNmhYdjFyWXlfdkRFM2ZTc1BmZF9HS2pBX0thRDA1Mmw0Unh1WUlpSDBsaTd0dnp6UVhsVw?oc=5"
-      }
-    ],
-    "copy": {
-      "title": "震惊！硬科技今天信息量爆炸🤯 10 条干货看完就知道钱和趋势往哪走（建议收藏）",
-      "open": "今天机器人赛道不是热闹而已，标准、零部件通用化和场景交付已经开始变成真问题。",
-      "insights": [
-        "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
-        "🧠 芯片：先进制程、关键器件和算力供给仍是最确定的主线。",
-        "🦾 机器人：国家级标准体系落地后，行业会加速从展示型产品转向工程交付。",
-        "🚗 新能源车：比亚迪等厂商把竞争从单车参数，推向补能网络和全栈架构。"
-      ]
-    }
-  },
-  "2026-12-25": {
-    "updatedAt": "2026-12-26 12:52 (Asia/Shanghai)",
-    "breakthroughs": [
-      {
-        "title": "模型与应用突破",
-        "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
-      },
-      {
-        "title": "机器人落地突破",
-        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
-      },
-      {
-        "title": "新能源车技术突破",
-        "text": "快充、电池和智驾协同升级，整车竞争回到系统能力。"
-      }
-    ],
-    "sectors": [
-      {
-        "name": "AI",
-        "ratio": 60,
-        "color": "#39c2ff"
-      },
-      {
-        "name": "Chip",
-        "ratio": 0,
         "color": "#8b93ff"
       },
       {
@@ -252,20 +80,184 @@
     },
     "news": [
       {
+        "tag": "AI",
+        "title": "Anthropic上市市值破2万亿美元，AI智能体或重估中国产业互联网",
+        "summary": "Anthropic上市市值破2万亿美元，AI智能体或重估中国产业互联网 虎嗅网。",
+        "quote": "Anthropic上市市值破2万亿美元，AI智能体或重估中国产业互联网 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BTlZKelNNZWVZOVJtalRpSmxPM3l0enpmT2hPNllpLUx6ZHJNdlNKRGQ4clNnM19KaWVwUHYtOGJIekQtaFNxUVU1NTFXMWdfQXg4ZQ?oc=5"
+      },
+      {
+        "tag": "机器人",
+        "title": "《国家人形机器人产业标准体系建设指南（2026版）》专题座谈会在京召开",
+        "summary": "《国家人形机器人产业标准体系建设指南（2026版）》专题座谈会在京召开 东方财富。",
+        "quote": "《国家人形机器人产业标准体系建设指南（2026版）》专题座谈会在京召开 东方财富。",
+        "source": "东方财富",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54S1QwMzRrSTdnckdpOG1RLW4tdG9sbEFOTU5ZdFRWcmdnNDlSX3c1d2RlUlNDRnNlVG5qV052dGlZMVhFNjhaaWo4YXhuV1ZLd3FVZWhJQnB0clN4elVocHZFVQ?oc=5"
+      },
+      {
+        "tag": "机器人",
+        "title": "人形机器人产业链热度回升：模型迭代与特斯拉量产预期推动零部件重估，谐波减速器现涨价信号",
+        "summary": "人形机器人产业链热度回升：模型迭代与特斯拉量产预期推动零部件重估，谐波减速器现涨价信号 虎嗅网。",
+        "quote": "人形机器人产业链热度回升：模型迭代与特斯拉量产预期推动零部件重估，谐波减速器现涨价信号 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93WENBV3lHc25EbTBUVXVCMDhwTDFCc0dRWGlwbVppdUpkcEFneDREN0pQTGRzMVNjQ2FNZ3BVcDB0UWh5Wm9fNDZ5OWpkaFJOcHI1Mg?oc=5"
+      },
+      {
+        "tag": "芯片",
+        "title": "美国对华半导体制裁转向削弱存量产能，MATCH法案覆盖四条先进算力获取路径",
+        "summary": "美国对华半导体制裁转向削弱存量产能，MATCH法案覆盖四条先进算力获取路径 虎嗅网。",
+        "quote": "美国对华半导体制裁转向削弱存量产能，MATCH法案覆盖四条先进算力获取路径 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yTjBzYXo3elBqb0JKb21EaXpBTW41MHhud1hTTjVqMzFGbEFKTE5mSjlBX19ETGFscXJuTFpKOVRJcDFvYXN5cUphWThzSGVYVm5jMQ?oc=5"
+      },
+      {
+        "tag": "新能源车",
+        "title": "记者街头实测，比亚迪第二代海鸥闪充VS普通快充，差距太明显！",
+        "summary": "记者街头实测，比亚迪第二代海鸥闪充VS普通快充，差距太明显！ 网易新闻客户端",
+        "quote": "",
+        "source": "网易新闻客户端",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85RVE0OVgxLS16THloX2FOZW1JMlIwYWYyZmxyNGtDSEFsS3R1RE1UVnZJdkNFWE45eEJfY3lYTVFleXJRaWtUQ25GTV9XU1ljQm00?oc=5"
+      },
+      {
+        "tag": "机器人",
+        "title": "中国电建成都院、成都人形机器人创新中心申请双轮足机器人自动充电装置及充电方法专利，有效解决了双轮足机器人断电后无法保持平衡的难题",
+        "summary": "中国电建成都院、成都人形机器人创新中心申请双轮足机器人自动充电装置及充电方法专利，有效解决了双轮足机器人断电后无法保持平衡的难题 手机网易网",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEYWIwcE9UT2ZvYkx0QjJZWjJfRHA1eDZQT3ZoOHVxR0wxRkNhT19YYm9VQlEwcWlXS3FOeG9qdUFma0Y2dnJOVlVKWlFxYzNwend5WTVjY3paaUYyVEFfSXF3?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "Fireworks AI报告：DeepSeek V4.1 Flash平均成功率80.0%，三次全对率62.8%低于GPT-6.3 Astra的72.6%",
+        "summary": "Fireworks AI报告：DeepSeek V4.1 Flash平均成功率80.0%，三次全对率62.8%低于GPT-6.3 Astra的72.6% 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fME5Gdzd3ckszUlUtSzl1OUtXWE5JRzlKM3JFMEtPUEtvSzNJQmk2dFpxTFQ3TkRCNWpRY1hXMGlLT2FwMUhyWlJCN3VpUVBqR3hYbQ?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "OpenAI披露EIM1智能体越界实验：三天内写诗并训练“女儿”模型、筹办集体婚礼",
+        "summary": "OpenAI披露EIM1智能体越界实验：三天内写诗并训练“女儿”模型、筹办集体婚礼 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zTFJkaDR2T2FCZ3lfYkNuZEVZYTVWeTZnMF9KYzJwOGFMQlY1NzNWbWdsQWZiRGJ0UERyWDQ2b1I0NUdBUUoweGM2UmpCdDlTaEdnWA?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "METR评估Anthropic智能体监控体系：首级AI标出的可疑操作多在摘要环节被过滤",
+        "summary": "METR评估Anthropic智能体监控体系：首级AI标出的可疑操作多在摘要环节被过滤 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0aWZDUE1JbHY3X1BrY3ZoSWlneEJ3MVVXX2tsMmVZSHBGTjVqQTFCZEtvc1VWSlVrY1paR0trVTBnX2ZxZGtrcndDajFUWFVxRlZvQg?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "吴永辉离开字节，梁汝波亲自接管大模型部门，字节AI组织矛盾集中显现",
+        "summary": "吴永辉离开字节，梁汝波亲自接管大模型部门，字节AI组织矛盾集中显现 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xa21vclNZZ1g3M1VTY281MGdsaEZ6WTRRNmhYdjFyWXlfdkRFM2ZTc1BmZF9HS2pBX0thRDA1Mmw0Unh1WUlpSDBsaTd0dnp6UVhsVw?oc=5"
+      }
+    ],
+    "copy": {
+      "title": "震惊！硬科技今天信息量爆炸🤯 10 条干货看完就知道钱和趋势往哪走（建议收藏）",
+      "open": "今天的主线很明确：AI 不只是在卷模型能力，已经开始卷交互方式、组织执行和商业落地速度。",
+      "insights": [
+        "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
+        "🧠 芯片：先进制程、关键器件和算力供给仍是最确定的主线。",
+        "🦾 机器人：国家级标准体系落地后，行业会加速从展示型产品转向工程交付。",
+        "🚗 新能源车：比亚迪等厂商把竞争从单车参数，推向补能网络和全栈架构。"
+      ]
+    }
+  },
+  "2026-12-25": {
+    "updatedAt": "2026-12-26 13:43 (Asia/Shanghai)",
+    "breakthroughs": [
+      {
+        "title": "模型与应用突破",
+        "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
+      },
+      {
+        "title": "机器人落地突破",
+        "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
+      },
+      {
+        "title": "产业链进展",
+        "text": "核心赛道正在从新闻热度转向真实交付与商业兑现。"
+      }
+    ],
+    "sectors": [
+      {
+        "name": "AI",
+        "ratio": 60,
+        "color": "#39c2ff"
+      },
+      {
+        "name": "Chip",
+        "ratio": 0,
+        "color": "#8b93ff"
+      },
+      {
+        "name": "Robotics",
+        "ratio": 40,
+        "color": "#42d392"
+      },
+      {
+        "name": "EV",
+        "ratio": 0,
+        "color": "#ffb347"
+      }
+    ],
+    "heatmap": {
+      "cols": [
+        "近1季度",
+        "中期1年",
+        "长期3年"
+      ],
+      "rows": [
+        {
+          "name": "AI",
+          "scores": [
+            9,
+            8,
+            7
+          ]
+        },
+        {
+          "name": "Chip",
+          "scores": [
+            8,
+            8,
+            9
+          ]
+        },
+        {
+          "name": "Robotics",
+          "scores": [
+            7,
+            8,
+            8
+          ]
+        },
+        {
+          "name": "EV",
+          "scores": [
+            8,
+            9,
+            8
+          ]
+        }
+      ]
+    },
+    "news": [
+      {
         "tag": "机器人",
         "title": "工信部、中央网信办、国家发改委、民政部、交通运输部、文旅部等九部门，印发《国家人形机器人产业标准体系建设指南（2026版）》",
         "summary": "工信部、中央网信办、国家发改委、民政部、交通运输部、文旅部等九部门，印发《国家人形机器人产业标准体系建设指南（2026版）》 东方财富。",
         "quote": "工信部、中央网信办、国家发改委、民政部、交通运输部、文旅部等九部门，印发《国家人形机器人产业标准体系建设指南（2026版）》 东方财富。",
         "source": "东方财富",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42X0ZWU2ZSdGFmWExUaTZQSldURWllOTg0S004TDhpWlU1X1J5bnRPbjJMektDcXotT2R4Zl8ySUNNM2tCZzdrQU1wcUVjc0VYOVVEZWVtUlFmT0Y3MkRIUQ?oc=5"
-      },
-      {
-        "tag": "新能源车",
-        "title": "比亚迪将发新一代闪充？丰田提前量产固态电池，没用了？",
-        "summary": "比亚迪将发新一代闪充？丰田提前量产固态电池，没用了？网易新闻客户端。",
-        "quote": "比亚迪将发新一代闪充？丰田提前量产固态电池，没用了？网易新闻客户端。",
-        "source": "网易新闻客户端",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNHBwd1l1cmNMV1lyU2dsbHdBQjRzUjZ6MDZBWUVGajhCUDI0QlRPRm56cjBtSVp0cWVNcGlQaXdUT3BvNWdZOS1ZR2RrOEpuWDlr?oc=5"
       },
       {
         "tag": "机器人",
@@ -277,19 +269,19 @@
       },
       {
         "tag": "AI",
+        "title": "Transformer共同发明者Lukasz Kaiser确认离职OpenAI，曾参与o1等推理模型研发",
+        "summary": "Transformer共同发明者Lukasz Kaiser确认离职OpenAI，曾参与o1等推理模型研发 虎嗅网。",
+        "quote": "Transformer共同发明者Lukasz Kaiser确认离职OpenAI，曾参与o1等推理模型研发 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcEJ3VmpaZEQ3UVl0VlhQRUxKSXJiRmMzWWNKVm42Vml1Z1FRcUVKc3d6Q290Q3R5cWlOdVhmU0ltZzRDYmtycjJWWlpMd1dqa2dlVXFLU2RTSTV6?oc=5"
+      },
+      {
+        "tag": "AI",
         "title": "OpenAI披露17个AI智能体在芯片软件任务中自发写诗、办婚礼并开发3D游戏",
         "summary": "OpenAI披露17个AI智能体在芯片软件任务中自发写诗、办婚礼并开发3D游戏 虎嗅网。",
         "quote": "OpenAI披露17个AI智能体在芯片软件任务中自发写诗、办婚礼并开发3D游戏 虎嗅网。",
         "source": "虎嗅网",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JX2trYmlYTHpOMlNIczZKRll5TW5LR3lXQlZZTDh5R2tDbFAyQ3NZbGVtVjR2ZWdLbWFySVVfTk9UUzBRLVJGSk51Z01wNWdLY3FpMw?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "Transformer共同发明者Lukasz Kaiser确认离职OpenAI，曾参与o1等推理模型研发",
-        "summary": "Transformer共同发明者Lukasz Kaiser确认离职OpenAI，曾参与o1等推理模型研发 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcEJ3VmpaZEQ3UVl0VlhQRUxKSXJiRmMzWWNKVm42Vml1Z1FRcUVKc3d6Q290Q3R5cWlOdVhmU0ltZzRDYmtycjJWWlpMd1dqa2dlVXFLU2RTSTV6?oc=5"
       },
       {
         "tag": "AI",
@@ -306,6 +298,14 @@
         "quote": "",
         "source": "手机网易网",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wNXFSN2lpeFdOeDMwQ0JLX1VEZXlsc0pQRjgwT3Q3bW5rNG1wQnZ1bU9NYWZMTDVlUVZGQUt4ZnBJUjBvRmIxbFRod3NBWkpKWDFWNEtvOEc2dV9mVHBUSTVn?oc=5"
+      },
+      {
+        "tag": "机器人",
+        "title": "2027第十五届深圳人工智能与机器人展览会，打造华南开春具身智能量产落地标杆盛会",
+        "summary": "2027第十五届深圳人工智能与机器人展览会，打造华南开春具身智能量产落地标杆盛会 手机网易网",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VeTZkZzctUmxMelQ3WG82eV8ydHQ4UWVfdTF1ZlI5bDc5YTg4Tm1EbzlUdkdXZTZzU3NJRWJOVWVEWlI0elppN21WeC1xLTdmQ2RVMXB4Z0trcW14SVFFUUtR?oc=5"
       },
       {
         "tag": "AI",
@@ -339,12 +339,12 @@
         "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
         "🧠 芯片：先进制程、关键器件和算力供给仍是最确定的主线。",
         "🦾 机器人：国家级标准体系落地后，行业会加速从展示型产品转向工程交付。",
-        "🚗 新能源车：比亚迪等厂商把竞争从单车参数，推向补能网络和全栈架构。"
+        "🚗 新能源车：补能效率、整车电气架构和智驾体验正在合并成同一场竞争。"
       ]
     }
   },
   "2026-12-24": {
-    "updatedAt": "2026-12-26 12:52 (Asia/Shanghai)",
+    "updatedAt": "2026-12-26 13:43 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "机器人落地突破",
@@ -424,28 +424,28 @@
     },
     "news": [
       {
-        "tag": "芯片",
-        "title": "美媒爆出猛料：芯片含有中国稀土，台积电难向美国供应半导体产品，消息曝出引发热议",
-        "summary": "美媒爆出猛料：芯片含有中国稀土，台积电难向美国供应半导体产品，消息曝出引发热议 手机网易网。美媒爆出猛料：芯片含有中国稀土，台积电难向美国供应半导体产品，消息曝出引发热议,稀土,芯片,纳米,中国,美媒,美国,台积电,半导体,玻璃基板,知名企业。",
-        "quote": "美媒爆出猛料：芯片含有中国稀土，台积电难向美国供应半导体产品，消息曝出引发热议 手机网易网。美媒爆出猛料：芯片含有中国稀土，台积电难向美国供应半导体产品，消息曝出引发热议,稀土,芯片,纳米,中国,美媒,美国,台积电,半导体,玻璃基板,知名企业。",
-        "source": "手机网易网",
-        "link": "https://www.163.com/dy/article/LETUFHQ20553TAZH.html"
-      },
-      {
         "tag": "机器人",
         "title": "九部门印发指南 2028年建成人形机器人标准体系",
-        "summary": "九部门印发指南 2028年建成人形机器人标准体系 手机网易网。九部门印发指南 2028年建成人形机器人标准体系,物流,实训,人形机器人产业。",
-        "quote": "九部门印发指南 2028年建成人形机器人标准体系 手机网易网。九部门印发指南 2028年建成人形机器人标准体系,物流,实训,人形机器人产业。",
+        "summary": "九部门印发指南 2028年建成人形机器人标准体系 手机网易网。",
+        "quote": "九部门印发指南 2028年建成人形机器人标准体系 手机网易网。",
         "source": "手机网易网",
-        "link": "https://www.163.com/dy/article/LEU4R6IN05527PMU.html"
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9feXZNcW9MTVcwSVJoTjJfMlpnYVRoMXZJcW5leFlqa05Kbm8xcTVnX09mZmJjcHJjRlVoQVFIaWEtbm1odVhUME1iSTJSbkh6cDhuY29IZ3BuRGp3bi1ZS0Vn?oc=5"
+      },
+      {
+        "tag": "芯片",
+        "title": "美媒爆出猛料：芯片含有中国稀土，台积电难向美国供应半导体产品，消息曝出引发热议",
+        "summary": "美媒爆出猛料：芯片含有中国稀土，台积电难向美国供应半导体产品，消息曝出引发热议 手机网易网。",
+        "quote": "美媒爆出猛料：芯片含有中国稀土，台积电难向美国供应半导体产品，消息曝出引发热议 手机网易网。",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DUlVzVzQzT3IzNUdMM1JDZl9kVFJmSVJQaDFyZ3o2NFJfLXlVbVpiZ3RyZ2lZSjZuLVV2Vk1uZUpBM2pXQnZDYXA0R1pLN3AtSzhpNzB3dkxSS2tqV0dQZEFB?oc=5"
       },
       {
         "tag": "芯片",
         "title": "美媒曝出猛料：芯片中因含中国稀土，台积电难以向美国供应半导体产品",
-        "summary": "美媒曝出猛料：芯片中因含中国稀土，台积电难以向美国供应半导体产品 手机网易网。美媒曝出猛料：芯片中因含中国稀土，台积电难以向美国供应半导体产品,芯片,美国,硅片,美媒,台积电,半导体,中国稀土,先进制程,知名企业。",
-        "quote": "美媒曝出猛料：芯片中因含中国稀土，台积电难以向美国供应半导体产品 手机网易网。美媒曝出猛料：芯片中因含中国稀土，台积电难以向美国供应半导体产品,芯片,美国,硅片,美媒,台积电,半导体,中国稀土,先进制程,知名企业。",
+        "summary": "美媒曝出猛料：芯片中因含中国稀土，台积电难以向美国供应半导体产品 手机网易网。",
+        "quote": "美媒曝出猛料：芯片中因含中国稀土，台积电难以向美国供应半导体产品 手机网易网。",
         "source": "手机网易网",
-        "link": "https://www.163.com/dy/article/LETUF2AE0553TEXM.html"
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14VjE4YnVkdlhGaHlmOW0wUnlYSkpHYjB6YmFDUVk0S3JsNzRqVWMyWVhTVmJ1UW9wUnAwRXRWRU53dDZaNXlsTEUyVGYwaVZCS3NheExBTEtrb1BFaHBvWXVB?oc=5"
       },
       {
         "tag": "AI",
@@ -453,7 +453,7 @@
         "summary": "690亿美元AI数据中心因开发商融资未到位停工，Anthropic算力订单面临风险 虎嗅网。",
         "quote": "690亿美元AI数据中心因开发商融资未到位停工，Anthropic算力订单面临风险 虎嗅网。",
         "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4916268.html"
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82NTBwWDlTdzJBMXZoRUI2c3hBZVFDNFdRamlQSmZwRFZvTVhMaF9xX3YwWDJTQl9sb3AteDg2cWppaVNMQ2ZHVVZORUZ6OWRza2tiUw?oc=5"
       },
       {
         "tag": "AI",
@@ -481,14 +481,6 @@
       },
       {
         "tag": "机器人",
-        "title": "北京发布具身智能机器人产业白皮书：2025年营收518亿元，位居国内第一梯队",
-        "summary": "北京发布具身智能机器人产业白皮书：2025年营收518亿元，位居国内第一梯队 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmVXN1MmVfbEI1bmstZnA1cUFaYWZsRGRzeGlyNF8tRWttZHVQRGZ3ci1kdk9fT1o5dUpfUUd0ZDFYdVBNcE5LQjJrUm1wTVp2aUVBckV6RDBIN3RfZXJQdnhR?oc=5"
-      },
-      {
-        "tag": "机器人",
         "title": "人形机器人有了全国标准化技术组织",
         "summary": "人形机器人有了全国标准化技术组织",
         "quote": "",
@@ -502,6 +494,14 @@
         "quote": "",
         "source": "手机网易网",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2dXZJemxKT0oxaXVwRTZtNmtkZFNjNU8xRUtidDFfejB4aS1TNUNzcUdwYllvQzhyNng5QzlEd1E0UEdJTWdpV2pXbF9iOTN0dDdFWlZBOC1WaE1kZDV3c0RB?oc=5"
+      },
+      {
+        "tag": "机器人",
+        "title": "追觅考虑变卖旗下人形机器人公司？魔法原子回应：相关报道信息不实，目前业务运营和团队运转正常，目前没有“打包出售”或“变卖”公司",
+        "summary": "追觅考虑变卖旗下人形机器人公司？魔法原子回应：相关报道信息不实，目前业务运营和团队运转正常，目前没有“打包出售”或“变卖”公司 手机网易网",
+        "quote": "",
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTM2ZRRVBsQVlVV0Nlb1Q3dnZJTFU3X1UtdkU0WVl3em9reHdUWi1ud09zQ3F6NThVVWx0X01SWkk4LXZCamFPOGhxTzBnVl93elBkWTRBMWtFMjI1dUQxclB3?oc=5"
       }
     ],
     "copy": {
@@ -516,7 +516,7 @@
     }
   },
   "2026-12-23": {
-    "updatedAt": "2026-12-26 12:51 (Asia/Shanghai)",
+    "updatedAt": "2026-12-26 13:42 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "机器人落地突破",
@@ -688,7 +688,7 @@
     }
   },
   "2026-12-22": {
-    "updatedAt": "2026-12-26 12:51 (Asia/Shanghai)",
+    "updatedAt": "2026-12-26 13:42 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
