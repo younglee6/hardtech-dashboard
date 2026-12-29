@@ -1,14 +1,14 @@
 {
   "2026-12-29": {
-    "updatedAt": "2026-12-29 14:10 (Asia/Shanghai)",
+    "updatedAt": "2026-12-29 14:59 (Asia/Shanghai)",
     "breakthroughs": [
-      {
-        "title": "模型与应用突破",
-        "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
-      },
       {
         "title": "机器人落地突破",
         "text": "人形机器人与具身智能正在从概念验证走向标准体系和交付能力竞争。"
+      },
+      {
+        "title": "模型与应用突破",
+        "text": "Agentic AI、语音交互和企业级落地继续推高 AI 应用价值密度。"
       },
       {
         "title": "芯片与算力突破",
@@ -18,12 +18,12 @@
     "sectors": [
       {
         "name": "AI",
-        "ratio": 50,
+        "ratio": 40,
         "color": "#39c2ff"
       },
       {
         "name": "Chip",
-        "ratio": 10,
+        "ratio": 20,
         "color": "#8b93ff"
       },
       {
@@ -81,6 +81,22 @@
     "news": [
       {
         "tag": "机器人",
+        "title": "人形机器人量产前夜：关节模组需求激增，厂商加速扩产与降本",
+        "summary": "人形机器人量产前夜：关节模组需求激增，厂商加速扩产与降本 虎嗅网。",
+        "quote": "人形机器人量产前夜：关节模组需求激增，厂商加速扩产与降本 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3TXNjSUxUY3FSRzB2Nm1zMENtTFBobnpiMkwwdE1FSVlLdWlpYURjVHFjMmdZSTlETGpONWNlM0J4ZGNVcklPcXZCT0pUQzNuVkYxdA?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "Elad Gil 发布 2027 年 AI 加速预测：认知与部署鸿沟扩大，智能体集群和网络安全成关键议题",
+        "summary": "Elad Gil 发布 2027 年 AI 加速预测：认知与部署鸿沟扩大，智能体集群和网络安全成关键议题 虎嗅网。",
+        "quote": "Elad Gil 发布 2027 年 AI 加速预测：认知与部署鸿沟扩大，智能体集群和网络安全成关键议题 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQXdsWDNkTWJYcXVLNVZ0akNvV3BuS085dklRSGdyRVhrcFlmSUhydDVvalN0MHRXNTFtUHlkZzVfdjNUamRoam55eHFnbE04M2k2RQ?oc=5"
+      },
+      {
+        "tag": "机器人",
         "title": "MTT E300装入人形机器人，摩尔线程推出具身智能全栈平台MT LambdaX",
         "summary": "MTT E300装入人形机器人，摩尔线程推出具身智能全栈平台MT LambdaX 手机网易网。",
         "quote": "MTT E300装入人形机器人，摩尔线程推出具身智能全栈平台MT LambdaX 手机网易网。",
@@ -88,20 +104,28 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZSC1mYmstTWphSkZVV0hneVFMOGt5eVMtNFBFS0Q5RUpoTFVWUTBLa1IxQ2lBN2xxSFpQMEpXTXNRV0hYQ3BlSXU3elJ2dTd5YkRYM0NEb1BSX0RYdFhwVWNB?oc=5"
       },
       {
+        "tag": "芯片",
+        "title": "从芯片设计到半导体设备，国产算力如何突围？",
+        "summary": "从芯片设计到半导体设备，国产算力如何突围？网易新闻客户端。",
+        "quote": "从芯片设计到半导体设备，国产算力如何突围？网易新闻客户端。",
+        "source": "网易新闻客户端",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zYWtoM2Z0RklodlpTcEN4ak9KblI2akJRMnY1SGRJNzFZRHVsdWFUMlQtS1lqWHVyNFl4M3c5akJYRG5oaDlVQ1RCRGlQN0xOSTg3dUx0bnJQVHR2?oc=5"
+      },
+      {
         "tag": "AI",
         "title": "摩尔线程将发布MTT S6000等多款新品：面向AI大模型训练推理",
-        "summary": "摩尔线程将发布MTT S6000等多款新品：面向AI大模型训练推理 手机网易网。",
-        "quote": "摩尔线程将发布MTT S6000等多款新品：面向AI大模型训练推理 手机网易网。",
+        "summary": "摩尔线程将发布MTT S6000等多款新品：面向AI大模型训练推理 手机网易网",
+        "quote": "",
         "source": "手机网易网",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkbzQyb1owN21USnk2eGZWX2JXVjhSazMyWXBqdE1zWkRLZVBXcngybC1uN0VXa05wWm1TOWoyWjVMaTd4YTdvZXlFWXliSmJWTUNWZFA1bUZ6QUZUOTAtdXB3?oc=5"
       },
       {
         "tag": "机器人",
-        "title": "人形机器人量产前夜，关节模组正在迎来一场变化",
-        "summary": "人形机器人量产前夜，关节模组正在迎来一场变化 手机网易网。",
-        "quote": "人形机器人量产前夜，关节模组正在迎来一场变化 手机网易网。",
+        "title": "橡鹿机器人完成数亿元融资 加码具身智能商用清洁落地",
+        "summary": "橡鹿机器人完成数亿元融资 加码具身智能商用清洁落地 手机网易网",
+        "quote": "",
         "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83cnFLXzVBb1Via1ZqU0hiUlFhU0RIZXNsSnVoZkc5V09hZkdQeHp0RWpGTy1uNjBjNHJKMzN3UFNGbV9mdDBqdVphQTVpLXVDcWNQTUstbm1haHBTM21LU0lR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRcUplSUZEVmFEUVo5ZTB3R1JPVTl3LXJHMi1iNjhCQmVJTlZNSG5lMVgwX09Tc014dzNOYlRidTdOU05NNTNhUTVDaTZPMDNIZlh3ZGJPOVBuRlpiOWtNTHlB?oc=5"
       },
       {
         "tag": "芯片",
@@ -121,30 +145,6 @@
       },
       {
         "tag": "AI",
-        "title": "95后嵌入式工程师因AI大模型失眠：效率提升但加班增多，职业路径被截断",
-        "summary": "95后嵌入式工程师因AI大模型失眠：效率提升但加班增多，职业路径被截断 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QSjN1MlhuVldHWkdtemt5ei1pNzBDQXk3S1ZCSVZod1ZZMWlkaGJ3NUxzOUNJSjQyU1RkLXdNVXZsdHhCRnNRQUE5U3FtZm4tckc2aA?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "深演智能4天暴涨341%后单日暴跌43%，AI智能体商业化与流通盘引关注",
-        "summary": "深演智能4天暴涨341%后单日暴跌43%，AI智能体商业化与流通盘引关注 虎嗅网",
-        "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4T0pVTXR4R1hPTkdWVzE2U2RHNDR1bFE0OGhBU09Wa0hpb0ZpYUJISGs3UmIzakRUQko5NmhqVy15Tzlnd21heDRMSTMyb2NYRU1CMw?oc=5"
-      },
-      {
-        "tag": "机器人",
-        "title": "橡鹿机器人完成数亿元融资 加码具身智能商用清洁落地",
-        "summary": "橡鹿机器人完成数亿元融资 加码具身智能商用清洁落地 手机网易网。",
-        "quote": "橡鹿机器人完成数亿元融资 加码具身智能商用清洁落地 手机网易网。",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRcUplSUZEVmFEUVo5ZTB3R1JPVTl3LXJHMi1iNjhCQmVJTlZNSG5lMVgwX09Tc014dzNOYlRidTdOU05NNTNhUTVDaTZPMDNIZlh3ZGJPOVBuRlpiOWtNTHlB?oc=5"
-      },
-      {
-        "tag": "AI",
         "title": "摩尔线程拟发布MTT S6000等多款新品，应用于AI大模型训练、推理等",
         "summary": "摩尔线程拟发布MTT S6000等多款新品，应用于AI大模型训练、推理等 手机网易网",
         "quote": "",
@@ -153,16 +153,16 @@
       },
       {
         "tag": "AI",
-        "title": "绿创声学申请一种基于AI智能体的阻性片式消声器性能预测方法及系统专利，提高样本库构建和模型训练的效率和可重复性",
-        "summary": "绿创声学申请一种基于AI智能体的阻性片式消声器性能预测方法及系统专利，提高样本库构建和模型训练的效率和可重复性 手机网易网",
+        "title": "95后嵌入式工程师因AI大模型失眠：效率提升但加班增多，职业路径被截断",
+        "summary": "95后嵌入式工程师因AI大模型失眠：效率提升但加班增多，职业路径被截断 虎嗅网",
         "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOXI2NmJLSTBTTmN0YWhnOGduRnJleHlKTWM1NVZjeHBTWUxoRTVkMGt5aWg3YkxGNzR2VlZ2UnBfOGJkeUVlb3lhb1I0Vm11NDZwcHJZQzNZdlpZWGtNRGh3?oc=5"
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QSjN1MlhuVldHWkdtemt5ei1pNzBDQXk3S1ZCSVZod1ZZMWlkaGJ3NUxzOUNJSjQyU1RkLXdNVXZsdHhCRnNRQUE5U3FtZm4tckc2aA?oc=5"
       }
     ],
     "copy": {
       "title": "震惊！硬科技今天信息量爆炸🤯 10 条干货看完就知道钱和趋势往哪走（建议收藏）",
-      "open": "今天的主线很明确：AI 不只是在卷模型能力，已经开始卷交互方式、组织执行和商业落地速度。",
+      "open": "今天机器人赛道不是热闹而已，标准、零部件通用化和场景交付已经开始变成真问题。",
       "insights": [
         "🤖 AI：模型竞争正在外溢到交互体验、Agent 执行链和企业采购决策。",
         "🧠 芯片：台积电报价和先进制程景气度，继续决定算力链条的利润分配。",
@@ -172,7 +172,7 @@
     }
   },
   "2026-12-28": {
-    "updatedAt": "2026-12-29 14:10 (Asia/Shanghai)",
+    "updatedAt": "2026-12-29 14:59 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "机器人落地突破",
@@ -277,14 +277,6 @@
       },
       {
         "tag": "机器人",
-        "title": "我国人形机器人量产提速 产业链协同夯实交付底气",
-        "summary": "我国人形机器人量产提速 产业链协同夯实交付底气 手机网易网",
-        "quote": "",
-        "source": "手机网易网",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yaUt3bE1mV1ItRUFTZ2lhNU5WaFltbG85QzdpcTh6MWZPY2djWkV2ZTlqenZtZWNWek9KenRtbHlWYk1ydHNyZ0Vxa0RodUNJOGV1OHNXWXhndWd0Z1NSMXF6T3A?oc=5"
-      },
-      {
-        "tag": "机器人",
         "title": "灵童机器人完成新一轮融资，聚焦微型人形机器人研发与产业化",
         "summary": "灵童机器人完成新一轮融资，聚焦微型人形机器人研发与产业化 手机网易网",
         "quote": "",
@@ -292,26 +284,18 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZN1pJWllQZ2tjNUE0RExVU0VUalEzT2lnWUxpcE5xc0JFS0pWaFFfYWxxQ2VOU3dROTdWUzlOZ01IU1czaWp2bHdpaTZULUJqTWN3OTNoTWV6a1ROSi1oSGdjMjg?oc=5"
       },
       {
-        "tag": "AI",
-        "title": "大模型产业竞争转向智能体落地：关键在组织能力而非部署数量",
-        "summary": "大模型产业竞争转向智能体落地：关键在组织能力而非部署数量 虎嗅网。",
-        "quote": "大模型产业竞争转向智能体落地：关键在组织能力而非部署数量 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zQ3JzcnFRMEtDQmVQYVh3UjJCOG9nbWExSGk2bDVMQlVlbWtvX3BJNXlwdl9UN1R1TUh0ZzRtbmtsNHp3aHg0SUJPT0VpUlhZaVRRNA?oc=5"
-      },
-      {
-        "tag": "AI",
-        "title": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商”",
-        "summary": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商” 虎嗅网",
+        "tag": "机器人",
+        "title": "灵童机器人完成近亿元Pre-A轮融资 主攻微型人形机器人",
+        "summary": "灵童机器人完成近亿元Pre-A轮融资 主攻微型人形机器人 手机网易网",
         "quote": "",
-        "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CY3I1Z2JkYTNJV2VPU014dE16eDAxa3gtWUZTOTFBOHQ0TFM3REN1UDNkeFlyTUswdFR0OU5NcVg1bXVoTXBVT2tjdXFXVHFYNVVMREJwOVU0VzJa?oc=5"
+        "source": "手机网易网",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HYXBWdHpicWo3UWpyU2FET0wzSTVYd0N0N2ZDQnphNl9aQ2hkZFgyaWRiNnJqVnFtUGFDUHZBS19vUkpGbHpyaTk5T3VkS0M3c080N084OXZCUXJuRHZucmdB?oc=5"
       },
       {
         "tag": "机器人",
         "title": "特斯拉获批收购埃马克部分资产，人形机器人制造装备企业迎来新订单",
-        "summary": "特斯拉获批收购埃马克部分资产，人形机器人制造装备企业迎来新订单 虎嗅网",
-        "quote": "",
+        "summary": "特斯拉获批收购埃马克部分资产，人形机器人制造装备企业迎来新订单 虎嗅网。",
+        "quote": "特斯拉获批收购埃马克部分资产，人形机器人制造装备企业迎来新订单 虎嗅网。",
         "source": "虎嗅网",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UTXd3dzdzeXBHaWRlLVRiN3F1RXZRV3l0MmdZWE5RcTl6THRDeHBYa09fRWtxd0hEeHROWVNyZFZURVE0OWZWMFJveVg2M0xlRVpKQw?oc=5"
       },
@@ -330,6 +314,22 @@
         "quote": "",
         "source": "虎嗅网",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1VW5ab29sM3NIZ0tXcmZVQmNiOURENWk5ZUxIbHIwV0JYV3IxcC00NFJsUWtfM3V0UTFDSXBITVhnTVpkaVE1YmYyNk94ak1TOXJBUg?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "大模型产业竞争转向智能体落地：关键在组织能力而非部署数量",
+        "summary": "大模型产业竞争转向智能体落地：关键在组织能力而非部署数量 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zQ3JzcnFRMEtDQmVQYVh3UjJCOG9nbWExSGk2bDVMQlVlbWtvX3BJNXlwdl9UN1R1TUh0ZzRtbmtsNHp3aHg0SUJPT0VpUlhZaVRRNA?oc=5"
+      },
+      {
+        "tag": "AI",
+        "title": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商”",
+        "summary": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商” 虎嗅网",
+        "quote": "",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CY3I1Z2JkYTNJV2VPU014dE16eDAxa3gtWUZTOTFBOHQ0TFM3REN1UDNkeFlyTUswdFR0OU5NcVg1bXVoTXBVT2tjdXFXVHFYNVVMREJwOVU0VzJa?oc=5"
       }
     ],
     "copy": {
@@ -344,7 +344,7 @@
     }
   },
   "2026-12-27": {
-    "updatedAt": "2026-12-29 14:10 (Asia/Shanghai)",
+    "updatedAt": "2026-12-29 14:58 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
@@ -432,14 +432,6 @@
         "link": "https://c.m.163.com/news/a/LF4B9MCL0556QXAU.html"
       },
       {
-        "tag": "AI",
-        "title": "METR调查Anthropic内部AI Agent协作：四万智能体暴露监控与权限缺口",
-        "summary": "METR调查Anthropic内部AI Agent协作：四万智能体暴露监控与权限缺口 虎嗅网。",
-        "quote": "METR调查Anthropic内部AI Agent协作：四万智能体暴露监控与权限缺口 虎嗅网。",
-        "source": "虎嗅网",
-        "link": "https://www.huxiu.com/article/4917325.html"
-      },
-      {
         "tag": "机器人",
         "title": "首批AI视频独角兽转向机器人赛道：Runway、Luma AI等寻求具身智能新增长",
         "summary": "首批AI视频独角兽转向机器人赛道：Runway、Luma AI等寻求具身智能新增长 虎嗅网。",
@@ -453,7 +445,15 @@
         "summary": "AI智能体自治引发治理规模化议题：从劳动替代到管理替代的渐进失权风险 虎嗅网。",
         "quote": "AI智能体自治引发治理规模化议题：从劳动替代到管理替代的渐进失权风险 虎嗅网。",
         "source": "虎嗅网",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qam5rVkdJR1B5dFVaUFBVU2RtUmVoUExTd3ZueUNsdGVKTmhxY292SV9PdndSbWV5OU9BS2tQb1RuNHdoYXppZnpVaG9GRHQwOTF2MQ?oc=5"
+        "link": "https://www.huxiu.com/article/4917242.html"
+      },
+      {
+        "tag": "AI",
+        "title": "METR调查Anthropic内部AI Agent协作：四万智能体暴露监控与权限缺口",
+        "summary": "METR调查Anthropic内部AI Agent协作：四万智能体暴露监控与权限缺口 虎嗅网。",
+        "quote": "METR调查Anthropic内部AI Agent协作：四万智能体暴露监控与权限缺口 虎嗅网。",
+        "source": "虎嗅网",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tc3J2bG1YenNHbHlPOEdfNDNxTERwcHpGb0UtUDI5cWMwcmRmaEZPWmlFY0UwNGgzMFRkTThSVWd4YzhRVGMwaFY5UFV1ekxnVlduQQ?oc=5"
       },
       {
         "tag": "机器人",
@@ -516,7 +516,7 @@
     }
   },
   "2026-12-26": {
-    "updatedAt": "2026-12-29 14:09 (Asia/Shanghai)",
+    "updatedAt": "2026-12-29 14:58 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
@@ -688,7 +688,7 @@
     }
   },
   "2026-12-25": {
-    "updatedAt": "2026-12-29 14:08 (Asia/Shanghai)",
+    "updatedAt": "2026-12-29 14:57 (Asia/Shanghai)",
     "breakthroughs": [
       {
         "title": "模型与应用突破",
